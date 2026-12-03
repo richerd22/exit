@@ -1,0 +1,98 @@
+[
+ {
+  "term": "GLA (gross leasable area)",
+  "definition": "The floor area tenants lease and pay rent on; the standard measure of a shopping center's size.",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Strip/convenience center",
+  "definition": "An attached row of stores or service outlets managed as one retail entity, with on-site parking usually in front, under 30,000 sq ft of GLA, with no anchor or only a small convenience store, drawing from under 1 mile (ICSC, 2017).",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Neighborhood center",
+  "definition": "A convenience-oriented center of 30,000-125,000 sq ft, typically anchored by a supermarket, drawing from about 3 miles (ICSC, 2017).",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Community center",
+  "definition": "A center of 125,000-400,000 sq ft with two or more anchors such as a discount store, supermarket or drugstore (ICSC, 2017).",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Trade area",
+  "definition": "The distance a center draws most of its shoppers from; ICSC uses it to classify center types.",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Triple net (NNN) lease",
+  "definition": "A lease where the tenant pays base rent plus its share of operating expenses, property taxes and insurance.",
+  "section": "strip",
+  "source_url": "https://www.hklaw.com/en/insights/publications/2026/03/who-pays-for-what-understanding-key-differences-in-triple-net"
+ },
+ {
+  "term": "CAM (common area maintenance)",
+  "definition": "The work of maintaining a property's common areas; the costs are typically charged back to tenants.",
+  "section": "strip",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Percentage rent",
+  "definition": "Rent owed on top of minimum rent once a tenant's sales pass a breakpoint; Simon's filings call it overage rent.",
+  "section": "strip",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Natural breakpoint",
+  "definition": "Annual base rent divided by the agreed percentage; sales above it trigger percentage rent.",
+  "section": "strip",
+  "source_url": "https://www.northmarq.com/insights/knowledge-center/understanding-percentage-rent-commercial-real-estate"
+ },
+ {
+  "term": "Co-tenancy clause",
+  "definition": "Lease language that cuts a tenant's rent, or lets it leave, if an anchor closes or too many other stores go dark.",
+  "section": "strip",
+  "source_url": "https://propertymetrics.com/blog/cotenancy/"
+ },
+ {
+  "term": "Outparcel (pad site)",
+  "definition": "A freestanding lot at the front of a shopping center, typically a bank, fast-food or casual-dining restaurant.",
+  "section": "strip",
+  "source_url": "https://en.wikipedia.org/wiki/Pad_site"
+ },
+ {
+  "term": "Ground lease",
+  "definition": "Renting the land under a pad site instead of buying it, with a lower up-front cost.",
+  "section": "strip",
+  "source_url": "https://en.wikipedia.org/wiki/Pad_site"
+ },
+ {
+  "term": "Necessity center",
+  "definition": "A shopping center built around daily-needs tenants such as restaurants, nail salons, dry cleaners, hair salons and grocery stores.",
+  "section": "tenants",
+  "source_url": "https://chainstoreage.com/real-estate/risk-averse-strip-mall-landlords-seek-internet-proof-renters-smaller-spaces"
+ },
+ {
+  "term": "Medtail",
+  "definition": "Medical tenants such as outpatient clinics, physical therapy centers and MRI facilities in retail space; a term from a CBRE broker.",
+  "section": "tenants",
+  "source_url": "https://www.bisnow.com/news/national/retail/healthcare-qsr-service-oriented-retail-have-made-strip-malls-strong-e-commerce-resistant-performers-80023"
+ },
+ {
+  "term": "Off-price",
+  "definition": "Retailers selling brand-name goods below department-store prices, such as TJX, Ross and Burlington.",
+  "section": "tenants",
+  "source_url": "https://retaildive.com/news/off-price-retailers-take-market-share-tjx-ross-burlington/813868/"
+ },
+ {
+  "term": "Cannibalization",
+  "definition": "A new store taking sales from the same chain's nearby store.",
+  "section": "tenants",
+  "source_url": "https://www.placer.ai/guides/retail-site-selection"
+ }
+]

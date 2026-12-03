@@ -1,0 +1,52 @@
+[
+ {
+  "q": "Why are there no gas stations or restaurants at Interstate rest areas?",
+  "a": "Federal law, 23 U.S.C. 111, bars states from allowing service stations or other commercial establishments serving drivers on the Interstate right-of-way. The only exemption is narrow: a state-owned establishment, run through concessionaires or otherwise, that existed before January 1, 1960. States may put state-operated vending machines in rest areas.",
+  "section": "highway"
+ },
+ {
+  "q": "When was the Interstate Highway System created?",
+  "a": "Eisenhower signed the Federal-Aid Highway Act of 1956 on June 29, 1956. It authorized 41,000 miles and $25 billion for fiscal years 1957 through 1969.",
+  "section": "highway"
+ },
+ {
+  "q": "What is the difference between a diamond and a cloverleaf interchange?",
+  "a": "A diamond uses four straight ramps meeting the crossroad at two intersections, often with signals. A cloverleaf uses loop ramps so drivers turn left by turning right and looping around; it fell out of favor because of weaving, land use and truck rollovers.",
+  "section": "highway"
+ },
+ {
+  "q": "How are highway exits numbered?",
+  "a": "The 2009 federal traffic manual (MUTCD) requires exit numbers based on mileposts, counted from the southern or western end of the route in each state, and bars consecutive numbering. Pennsylvania announced its switch from sequential to mileage-based numbers in 2001; California began numbering its freeway exits by mileage in 2002.",
+  "section": "highway"
+ },
+ {
+  "q": "Why are odd-numbered Interstates north-south?",
+  "a": "FHWA's numbering grid gives odd numbers to north-south routes and even numbers to east-west routes, with the lowest numbers in the west and the south. Three-digit routes take the parent's number, with an even first digit for beltways and an odd one for spurs.",
+  "section": "highway"
+ },
+ {
+  "q": "Is the Interstate Highway System finished?",
+  "a": "Not officially. FHWA says the program \"didn't\" end and names one project still likely to be built under the 1956 Act: a connection north of Philadelphia that closes the last gap in I-95.",
+  "section": "highway"
+ },
+ {
+  "q": "How do businesses get on the blue Gas Food Lodging signs?",
+  "a": "The signs are Specific Service signs under the federal MUTCD. Businesses should normally be within 3 miles of the interchange, each sign holds no more than six logos, and each state's signing policy sets what businesses pay.",
+  "section": "services"
+ },
+ {
+  "q": "Do gas stations make money on gas?",
+  "a": "In 2025 US convenience stores sold $476.3 billion of fuel and $341.2 billion of other goods, according to NACS. Fuel was 65.0% of sales dollars but only 38.8% of gross profit dollars.",
+  "section": "services"
+ },
+ {
+  "q": "Why are Cracker Barrels always by the interstate?",
+  "a": "By design: Cracker Barrel's fiscal 2025 annual report says about 83% of its 657 stores are along interstate highways.",
+  "section": "services"
+ },
+ {
+  "q": "When was Waffle House founded?",
+  "a": "Joe Rogers Sr. and Tom Forkner opened the first Waffle House on Labor Day weekend 1955 in Avondale Estates, Georgia. The original building reopened in 2008 as the Waffle House Museum.",
+  "section": "services"
+ }
+]

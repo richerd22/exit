@@ -1,0 +1,564 @@
+[
+ {
+  "brand": "Courtyard",
+  "parent": "Marriott International",
+  "launched": "1982 or 1983",
+  "tier": "select",
+  "what": "Marriott's original select-service hotel, built around flexible spaces for working travelers; CoStar dates its debut to 1982 and LODGING to 1983, both in Atlanta.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi",
+  "launched_source": "https://www.costar.com/article/82282674/33-years-later-marriotts-gamble-still-pays; https://lodgingmagazine.com/?p=7254"
+ },
+ {
+  "brand": "Fairfield by Marriott",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "A good-value Marriott hotel sold on a 100% guarantee of a worry-free stay.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "SpringHill Suites",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "A Marriott hotel pitched on service, stylish decor and small extras.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Four Points",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "An essentials-focused Marriott hotel that leans on local beer and sports.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Four Points Flex by Sheraton",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "A pared-back Four Points that sticks to the basics.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "AC Hotels",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "A design-minded Marriott hotel that keeps to the details and services guests need.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Aloft Hotels",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "An urban-style Marriott hotel built around lively social spaces.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Moxy Hotels",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "Cozy rooms and social spaces at a fair price.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "City Express",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "select",
+  "what": "Modern hotels in convenient locations, now listed in Marriott's select group.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Residence Inn",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "longer stays",
+  "what": "A Marriott extended-stay brand for long stays.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "TownePlace Suites",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "longer stays",
+  "what": "Extended-stay suites aimed at keeping long-stay guests productive.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Element Hotels",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "longer stays",
+  "what": "An extended-stay brand with open, modern design and healthy options.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "StudioRes",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "longer stays",
+  "what": "Studio-style extended-stay rooms where guests keep their own routines.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Sheraton",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "premium",
+  "what": "A premium Marriott hotel found in hundreds of communities worldwide.",
+  "source_url": "https://www.marriott.com/marriott-brands.mi"
+ },
+ {
+  "brand": "Sonder by Marriott Bonvoy",
+  "parent": "Marriott International",
+  "launched": "",
+  "tier": "discontinued",
+  "what": "A former Marriott apartment-style brand; Marriott ended the licensing deal in November 2025 and Sonder moved to liquidate.",
+  "source_url": "https://skift.com/2025/11/10/sonder-shuts-down-after-marriott-termination-marking-the-end-of-a-hospitality-experiment/"
+ },
+ {
+  "brand": "Hampton by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "elevated essentials",
+  "what": "A Hilton brand sold on consistent, friendly service and a free hot breakfast.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Hilton Garden Inn",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "elevated essentials",
+  "what": "Upscale Hilton rooms with extra amenities.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Tru by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "elevated essentials",
+  "what": "Small rooms, a playful lobby and a free pancake breakfast at a value price.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Spark by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "elevated essentials",
+  "what": "Hilton's budget brand covering the essentials.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Homewood Suites by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "spacious suites",
+  "what": "Studio and one-bedroom suites with full kitchens and free hot breakfast.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Home2 Suites by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "spacious suites",
+  "what": "Family- and pet-friendly suites with kitchens and outdoor grills and fire pits.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Embassy Suites by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "spacious suites",
+  "what": "Two-room suites with a cooked-to-order breakfast and an evening reception.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "LivSmart Studios by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "spacious suites",
+  "what": "A value extended-stay brand with apartment-style rooms for stays of 20 nights or more.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "DoubleTree by Hilton",
+  "parent": "Hilton",
+  "launched": "",
+  "tier": "premium experiences",
+  "what": "A Hilton hotel with dining, fitness and event space, and a cookie at check-in.",
+  "source_url": "https://www.hilton.com/en/brands/"
+ },
+ {
+  "brand": "Holiday Inn",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "1952",
+  "tier": "essentials",
+  "what": "IHG's original family motel brand; the first one opened on Summer Avenue in Memphis on August 1, 1952.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation",
+  "launched_source": "https://www.hmdb.org/m.asp?m=63364"
+ },
+ {
+  "brand": "Holiday Inn Express",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "essentials",
+  "what": "An IHG essentials brand sold as 'simple, smart travel.'",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "avid hotels",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "essentials",
+  "what": "An IHG essentials brand built on the idea that the rest is easy.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Garner",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "essentials",
+  "what": "An IHG essentials brand for easygoing stays on the way somewhere.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Staybridge Suites",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "suites",
+  "what": "An IHG suites brand.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Candlewood Suites",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "suites",
+  "what": "An IHG suites brand pitched as a space to settle in.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Atwell Suites",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "suites",
+  "what": "An IHG suites brand.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Crowne Plaza",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "premium",
+  "what": "An IHG premium hotel built around meetings and gatherings.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Hotel Indigo",
+  "parent": "IHG Hotels & Resorts",
+  "launched": "",
+  "tier": "luxury & lifestyle",
+  "what": "An IHG luxury and lifestyle brand sold on making travel inspiring.",
+  "source_url": "https://www.ihg.com/hotels/us/en/reservation"
+ },
+ {
+  "brand": "Comfort",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel & relax",
+  "what": "A Choice brand with free hot breakfast and a pool and fitness center at most locations.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Quality Inn",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel & relax",
+  "what": "An affordable Choice hotel with free breakfast and Wi-Fi.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Sleep Inn",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel & relax",
+  "what": "A Choice hotel designed around a quiet night's sleep.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Clarion Pointe",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel & relax",
+  "what": "An affordable, modern Choice hotel with a free breakfast.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Country Inn & Suites by Radisson",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel & relax",
+  "what": "A community-minded hotel with hot breakfast and a pool, owned by Choice in the Americas.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Cambria Hotels",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel with more",
+  "what": "Choice's upscale brand for business and leisure, with locally inspired menus.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Ascend Collection",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel with more",
+  "what": "Choice's collection of historic, boutique and resort hotels that keep their own character.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Everhome Suites",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel longer",
+  "what": "A new Choice extended-stay brand with full kitchens, laundry and weekly housekeeping.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "WoodSpring Suites",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel longer",
+  "what": "Budget extended-stay rooms with kitchens and biweekly housekeeping.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "MainStay Suites",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel longer",
+  "what": "Apartment-style suites with full kitchens and weekly housekeeping.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Econo Lodge",
+  "parent": "Choice Hotels International",
+  "launched": "",
+  "tier": "travel simply",
+  "what": "A budget Choice motel with free Wi-Fi and continental breakfast.",
+  "source_url": "https://www.choicehotels.com/brands"
+ },
+ {
+  "brand": "Hyatt Place",
+  "parent": "Hyatt Hotels Corporation",
+  "launched": "",
+  "tier": "essentials",
+  "what": "Listed in Hyatt's Essentials Portfolio at year-end 2025.",
+  "source_url": "https://www.businesswire.com/news/home/20260212984481/en"
+ },
+ {
+  "brand": "Hyatt House",
+  "parent": "Hyatt Hotels Corporation",
+  "launched": "",
+  "tier": "essentials",
+  "what": "Listed in Hyatt's Essentials Portfolio at year-end 2025.",
+  "source_url": "https://www.businesswire.com/news/home/20260212984481/en"
+ },
+ {
+  "brand": "Hyatt Studios",
+  "parent": "Hyatt Hotels Corporation",
+  "launched": "",
+  "tier": "essentials",
+  "what": "Listed in Hyatt's Essentials Portfolio at year-end 2025.",
+  "source_url": "https://www.businesswire.com/news/home/20260212984481/en"
+ },
+ {
+  "brand": "Super 8",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "economy",
+  "what": "A road-trip motel brand with thousands of North American locations.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Days Inn",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "economy",
+  "what": "An upbeat economy brand built around small touches.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Microtel",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "economy",
+  "what": "Modern rooms and consistent service at an affordable price.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Travelodge",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "economy",
+  "what": "An economy brand aimed at hikers and beach trips.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "La Quinta",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "midscale",
+  "what": "A midscale brand with free daily breakfast and pillow-top mattresses.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Wingate",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "midscale",
+  "what": "Oversized rooms aimed at keeping business travelers on schedule.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Baymont",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "midscale",
+  "what": "A good-value hotel with free breakfast.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "AmericInn",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "midscale",
+  "what": "A midscale brand with cozy lobbies and a homestyle breakfast.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Ramada",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "midscale",
+  "what": "A worldwide brand that runs from full-service hotels to quick stops.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Hawthorn Extended Stay",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "extended stay",
+  "what": "Suites with full kitchens and free hot breakfast.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "WaterWalk Extended Stay",
+  "parent": "Wyndham Hotels & Resorts",
+  "launched": "",
+  "tier": "extended stay",
+  "what": "Furnished suites with kitchens, living areas and laundry; Wyndham's 25th brand, announced in 2025.",
+  "source_url": "https://www.wyndhamhotels.com/about-us"
+ },
+ {
+  "brand": "Best Western",
+  "parent": "Best Western Hotels & Resorts (WorldHotels)",
+  "launched": "",
+  "tier": "",
+  "what": "Best Western's core brand; each hotel is independently owned and operated.",
+  "source_url": "https://www.bestwestern.com/en_US/about/press-media/best-western-brands.html"
+ },
+ {
+  "brand": "Best Western Plus",
+  "parent": "Best Western Hotels & Resorts (WorldHotels)",
+  "launched": "",
+  "tier": "",
+  "what": "A Best Western brand listed alongside the core and Premier brands.",
+  "source_url": "https://www.bestwestern.com/en_US/about/press-media/best-western-brands.html"
+ },
+ {
+  "brand": "SureStay Hotels",
+  "parent": "Best Western Hotels & Resorts (WorldHotels)",
+  "launched": "",
+  "tier": "",
+  "what": "A Best Western-family brand listed with SureStay Collection and SureStay Studio.",
+  "source_url": "https://www.bestwestern.com/en_US/about/press-media/best-western-brands.html"
+ },
+ {
+  "brand": "Sonesta Select",
+  "parent": "Sonesta International Hotels",
+  "launched": "",
+  "tier": "focused service",
+  "what": "A focused-service Sonesta hotel.",
+  "source_url": "https://www.sonesta.com/"
+ },
+ {
+  "brand": "Sonesta Simply Suites",
+  "parent": "Sonesta International Hotels",
+  "launched": "",
+  "tier": "extended stay",
+  "what": "Sonesta's extended-stay suites brand.",
+  "source_url": "https://www.sonesta.com/"
+ },
+ {
+  "brand": "Red Lion Hotels Inns & Suites",
+  "parent": "Sonesta International Hotels",
+  "launched": "",
+  "tier": "focused service",
+  "what": "A focused-service brand in the Sonesta family.",
+  "source_url": "https://www.sonesta.com/"
+ },
+ {
+  "brand": "Americas Best Value Inn & Suites",
+  "parent": "Sonesta International Hotels",
+  "launched": "",
+  "tier": "value",
+  "what": "Sonesta's value-tier brand.",
+  "source_url": "https://www.sonesta.com/"
+ },
+ {
+  "brand": "Motel 6",
+  "parent": "G6 Hospitality",
+  "launched": "",
+  "tier": "",
+  "what": "A motel brand offering a clean room at a fair price; G6 says it created the economy lodging segment in 1962.",
+  "source_url": "https://g6hospitality.com/"
+ },
+ {
+  "brand": "Studio 6",
+  "parent": "G6 Hospitality",
+  "launched": "",
+  "tier": "",
+  "what": "G6's extended-stay brand with smoke-free modern rooms.",
+  "source_url": "https://g6hospitality.com/"
+ },
+ {
+  "brand": "Red Roof Inn",
+  "parent": "Red Roof",
+  "launched": "",
+  "tier": "economy",
+  "what": "Red Roof's core economy motel.",
+  "source_url": "https://www.redroof.com/about-us"
+ },
+ {
+  "brand": "Red Roof PLUS+",
+  "parent": "Red Roof",
+  "launched": "",
+  "tier": "upscale economy",
+  "what": "Red Roof's upgraded rooms at a value price, a tier the company calls Upscale Economy.",
+  "source_url": "https://www.redroof.com/about-us"
+ },
+ {
+  "brand": "HomeTowne Studios by Red Roof",
+  "parent": "Red Roof",
+  "launched": "",
+  "tier": "extended stay",
+  "what": "Basic extended-stay rooms.",
+  "source_url": "https://www.redroof.com/about-us"
+ }
+]

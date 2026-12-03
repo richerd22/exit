@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Express Start",
+  "definition": "Holiday Inn Express's branded free breakfast bar, rolled out to about 1,200 hotels in early 2003 with a signature cinnamon roll.",
+  "section": "expect",
+  "source_url": "https://www.hotel-online.com/News/PR2003_1st/Mar03_HIBreakfast.html"
+ },
+ {
+  "term": "Turndown amenity",
+  "definition": "A treat left when staff prepare the bed at night; DoubleTree's cookie began as one in 1986.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/uploads/2022/04/DoubleTree-by-Hilton-Cookie-Fact-Sheet-1.pdf"
+ },
+ {
+  "term": "Evening Reception",
+  "definition": "Embassy Suites' nightly hour and a half of light bites and two free drinks for guests 21 and over.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/food-beverage/embassy-suites-by-hilton-evening-reception-is-the-ultimate-travel-perk"
+ },
+ {
+  "term": "Hampton Guarantee",
+  "definition": "Hampton's 100% satisfaction promise, first offered in 1989.",
+  "section": "expect",
+  "source_url": "https://www.hotel-online.com/news/limited-service-pioneer-hampton-inns-now-has-800-properties-oct-1998"
+ },
+ {
+  "term": "Upper midscale",
+  "definition": "The hotel tier between midscale and upscale, home of Hampton and Holiday Inn Express; Hilton credits Hampton with creating it.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/hampton-by-hilton-fact-sheet"
+ },
+ {
+  "term": "NAGSI",
+  "definition": "J.D. Power's North America Hotel Guest Satisfaction Index, scoring hotel brands within price segments on a 1,000-point scale across seven areas.",
+  "section": "best",
+  "source_url": "https://www.hospitalitynet.org/news/4133492/great-guest-rooms-improved-hotel-upkeep-drive-surge-in-hotel-guest-satisfaction-jd-power-finds"
+ },
+ {
+  "term": "ACSI",
+  "definition": "American Customer Satisfaction Index, 0-100 scores built from consumer surveys; its 2026 travel study put lodging at 77.",
+  "section": "best",
+  "source_url": "https://www.moneytalksnews.com/these-are-best-and-worst-hotel-brands-in-america-in-ranked-by-guests/"
+ },
+ {
+  "term": "Waffle House Index",
+  "definition": "An informal green, yellow and red disaster gauge based on whether the local Waffle House is open with a full menu, a limited menu or not at all.",
+  "section": "best",
+  "source_url": "https://fortune.com/2026/10/08/waffle-house-index-natural-disaster-relief/"
+ },
+ {
+  "term": "Gross leasable area (GLA)",
+  "definition": "The floor area a mall can rent to tenants; mall size claims often mix it with total area.",
+  "section": "best",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_largest_shopping_malls_in_the_United_States"
+ },
+ {
+  "term": "Couples' resort",
+  "definition": "A Poconos resort for couples only, built around themed rooms such as heart-shaped tubs and champagne-glass whirlpools.",
+  "section": "themed",
+  "source_url": "https://inquirer.com/news/pennsylvania/pocono-palace-closing-pretty-good-hotel-tour-20240413.html"
+ },
+ {
+  "term": "Champagne-glass tub",
+  "definition": "A 7-foot whirlpool shaped like a champagne glass, introduced in the Poconos in 1983 or 1984 depending on the source.",
+  "section": "themed",
+  "source_url": "https://en.wikipedia.org/wiki/Morris_Wilkins"
+ },
+ {
+  "term": "Fantasy suite",
+  "definition": "A motel room built around a theme, such as Arabian Nights or Caesar's Court, usually with a whirlpool.",
+  "section": "themed",
+  "source_url": "https://www.startribune.com/bizbeat-burnsville-makes-way-for-new-businesses/134363388"
+ },
+ {
+  "term": "Wigwam Village",
+  "definition": "Frank Redford's patented motel of concrete teepee-shaped rooms; seven were built and three survive.",
+  "section": "themed",
+  "source_url": "https://www.nps.gov/places/wigwam-village-motel-6.htm"
+ },
+ {
+  "term": "Moon pool",
+  "definition": "An opening in the floor of an underwater habitat, used to enter from the water; how guests enter Jules' Undersea Lodge.",
+  "section": "themed",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/107402-first-underwater-hotel"
+ },
+ {
+  "term": "Love hotel",
+  "definition": "A Japanese short-stay hotel rented by the hour, often themed; the term dates from the late 1960s or early 1970s.",
+  "section": "themed",
+  "source_url": "https://www.nippon.com/en/views/b02701/"
+ },
+ {
+  "term": "Madonna pink",
+  "definition": "The signature pink of the Madonna Inn in San Luis Obispo, California.",
+  "section": "themed",
+  "source_url": "https://pbssocal.org/shows/artbound/think-pink-the-madonna-inn-san-luis-obispos-kitsch-castle"
+ },
+ {
+  "term": "5:30 Kickback",
+  "definition": "Drury Hotels' free nightly spread of dinnertime snacks, cold drinks, beer, wine and mixed drinks, 5:30 to 7 p.m., with local limits on alcohol.",
+  "section": "expect",
+  "source_url": "https://www.druryhotels.com/about/amenities"
+ },
+ {
+  "term": "Spin2 Cycle",
+  "definition": "Home2 Suites' combined fitness room and guest laundry, so guests can work out while their laundry runs.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/home2-suites-by-hilton-fact-sheet"
+ },
+ {
+  "term": "Bright Side Breakfast",
+  "definition": "La Quinta's free daily breakfast, with waffles, eggs and breakfast meats; offerings vary by hotel.",
+  "section": "expect",
+  "source_url": "https://www.wyndhamhotels.com/laquinta/about-us"
+ }
+]

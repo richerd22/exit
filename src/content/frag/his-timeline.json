@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1907",
+  "label": "Roland Park Business Block",
+  "detail": "A row of six shops in Baltimore, credited by the Richmond Fed as the world's first shopping center.",
+  "source_url": "https://www.richmondfed.org/publications/research/econ_focus/2022/q3_economic_history",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1922",
+  "label": "Country Club Plaza announced",
+  "detail": "J.C. Nichols announces a car-oriented shopping district in Kansas City in April; its first building and free garage open in 1923.",
+  "source_url": "https://flatlandkc.org/news-issues/nichols-folly-a-century-of-the-country-club-plaza/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1923",
+  "label": "First parking minimum",
+  "detail": "Columbus, Ohio, requires at least one off-street space per unit in new apartment buildings.",
+  "source_url": "https://www.worksinprogress.news/p/the-prophet-of-parking",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1924-10-24",
+  "label": "First drive-in market opens",
+  "detail": "Ye Market Place opens in Glendale, California, drawing an estimated 40,000 people in about 11,000 cars.",
+  "source_url": "https://thereader.mitpress.mit.edu/drive-in-markets-of-the-1920s/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1926-11-22",
+  "label": "Euclid v. Ambler decided",
+  "detail": "The Supreme Court upholds comprehensive zoning, 6-3, the legal basis for separating shops from houses.",
+  "source_url": "https://www.scotusblog.com/2026/10/when-the-supreme-court-blessed-zoning/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1934-06-27",
+  "label": "FHA created",
+  "detail": "The National Housing Act creates the Federal Housing Administration and long, low-down-payment mortgages.",
+  "source_url": "https://moodle.brynmawr.edu/pluginfile.php/32897/mod_resource/content/1/Jackson%2C%20Kenneth%20T%20_1987_Federal%20Subsidy%20and%20the%20American%20Dream.pdf",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1947",
+  "label": "Levittown begins",
+  "detail": "Levitt starts building on Long Island; by 1951 the town has 17,447 homes.",
+  "source_url": "https://www.history.com/articles/levittown-suburbs-tract-housing",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1954-08-16",
+  "label": "Accelerated depreciation",
+  "detail": "The Internal Revenue Code of 1954 takes effect, allowing faster write-offs for new buildings.",
+  "source_url": "https://www.ebsco.com/research-starters/history/us-tax-laws-allow-accelerated-depreciation",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1956-06-29",
+  "label": "Federal-Aid Highway Act signed",
+  "detail": "Eisenhower authorizes 41,000 miles of Interstate and $25 billion, with a 90 percent federal share.",
+  "source_url": "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1956-10-08",
+  "label": "Southdale opens",
+  "detail": "Victor Gruen's Southdale in Edina, Minnesota, opens as the first enclosed, climate-controlled mall in the US.",
+  "source_url": "https://www.mnhs.org/mnopedia/search/index/structure/southdale-center",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1978",
+  "label": "Gruen disowns the mall",
+  "detail": "In a London speech, Victor Gruen disowns the mall developments he helped start.",
+  "source_url": "https://en.wikipedia.org/wiki/Victor_Gruen",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1986",
+  "label": "Tax Reform Act",
+  "detail": "From 1987 commercial buildings go to 31.5-year straight-line depreciation, and passive loss rules limit real estate shelters.",
+  "source_url": "https://www.everycrsreport.com/reports/RL30163.html",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1991",
+  "label": "Edge City published",
+  "detail": "Joel Garreau names the new suburban hubs that grew around interchanges.",
+  "source_url": "https://en.wikipedia.org/wiki/Edge_city",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2025-02-06",
+  "label": "Donald Shoup dies",
+  "detail": "When the parking scholar died, 99 cities in eight countries had fully abolished parking minimums.",
+  "source_url": "https://www.worksinprogress.news/p/the-prophet-of-parking",
+  "era": "2000-now"
+ }
+]

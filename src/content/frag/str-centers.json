@@ -1,0 +1,72 @@
+[
+ {
+  "type": "Super-regional mall",
+  "size": "800,000+ sq ft GLA; 60-120 acres",
+  "anchors": "3 or more: full-line or junior department store, mass merchant, discount department store or fashion apparel store",
+  "what": "Similar in concept to a regional mall but with more variety and assortment, drawing from 5-25 miles. 620 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Regional mall",
+  "size": "400,000-800,000 sq ft GLA; 40-100 acres",
+  "anchors": "2 or more: full-line or junior department store, mass merchant, discount department store or fashion apparel store",
+  "what": "General merchandise or fashion center, typically enclosed with inward-facing stores on a common walkway and parking around the outside, drawing from 5-15 miles. 600 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Community center",
+  "size": "125,000-400,000 sq ft GLA; 10-40 acres",
+  "anchors": "2 or more: discount store, supermarket, drugstore, large specialty discounter",
+  "what": "ICSC's 'large neighborhood center,' with 15-40 stores and a wider range of apparel than a neighborhood center, usually laid out in a line as a strip or in an L or U shape, drawing from 3-6 miles. 9,776 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Neighborhood center",
+  "size": "30,000-125,000 sq ft GLA; 3-5 acres",
+  "anchors": "1 or more, typically a supermarket (anchors take 30-50% of GLA)",
+  "what": "Convenience-oriented center with 5-20 stores, drawing from 3 miles. 32,588 in the US in 2017, holding 2.34 billion sq ft, more than the regional and super-regional malls put together.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Strip/convenience center",
+  "size": "Under 30,000 sq ft GLA; under 3 acres",
+  "anchors": "None, or a small convenience store such as a mini-mart",
+  "what": "An attached row of stores or service outlets managed as one retail entity, with on-site parking usually in front and no enclosed walkways, selling a narrow mix of goods and personal services to a trade area under 1 mile. 68,936 in the US in 2017, the most numerous type.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Power center",
+  "size": "250,000-600,000 sq ft GLA; 25-80 acres",
+  "anchors": "3 or more category-dominant (home improvement, discount department store, warehouse club, off-price), 70-90% of GLA",
+  "what": "Mostly big boxes with only a few small tenants, drawing from 5-10 miles. 2,258 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Lifestyle center",
+  "size": "150,000-500,000 sq ft GLA; 10-40 acres",
+  "anchors": "0-2 large-format upscale specialty stores (0-50% of GLA)",
+  "what": "Upscale national-chain specialty stores with dining and entertainment in an outdoor setting, drawing from 8-12 miles. 491 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Factory outlet center",
+  "size": "50,000-400,000 sq ft GLA; 10-50 acres",
+  "anchors": "Manufacturers' and retailers' outlets",
+  "what": "Manufacturers' and retailers' outlet stores selling brand-name goods at a discount, drawing from 25-75 miles, the widest trade area ICSC lists, shared with theme/festival centers. 367 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Theme/festival center",
+  "size": "80,000-250,000 sq ft GLA; 5-20 acres",
+  "anchors": "Restaurants, entertainment",
+  "what": "Leisure, tourist, retail and service offerings with entertainment as a unifying theme, often urban and sometimes in older or historic buildings, drawing from 25-75 miles. 159 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "type": "Airport retail",
+  "size": "75,000-300,000 sq ft GLA",
+  "anchors": "None; specialty retail and restaurants",
+  "what": "ICSC's one limited-purpose type: shops consolidated inside a commercial airport. 62 in the US in 2017.",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ }
+]

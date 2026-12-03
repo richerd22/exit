@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How much of America is parking lots?",
+  "a": "A USGS model estimated that about 20% of commercial land in the lower 48 states was parking lot in 2012. One analyst's 2018 estimate puts the US total at more than a billion off-street spaces.",
+  "section": "parking"
+ },
+ {
+  "q": "Which cities have eliminated parking minimums?",
+  "a": "Buffalo was the first US city to drop them citywide, in 2017. By July 2026 the Parking Reform Network counted 116 cities with no citywide minimums, including Baltimore, Denver, Hartford, Minneapolis and San Francisco, as reported by Stateline.",
+  "section": "parking"
+ },
+ {
+  "q": "What did California AB 2097 do?",
+  "a": "Signed on September 22, 2022 and effective January 1, 2023, it bars parking minimums for most projects within half a mile of a major transit stop. A 2024 law, AB 2553, widened the definition of a major transit stop.",
+  "section": "parking"
+ },
+ {
+  "q": "What is a stroad?",
+  "a": "A stroad is a wide, fast arterial lined with driveways to strip malls and drive-throughs, trying to be both a street and a road. The term is credited to Charles Marohn of Strong Towns.",
+  "section": "costs"
+ },
+ {
+  "q": "How many pedestrians die in the US each year?",
+  "a": "NHTSA counted 7,314 pedestrian deaths in 2023, after a 40-year high of 7,522 in 2022. GHSA's preliminary count for 2025 is 6,732, the third straight annual decline.",
+  "section": "costs"
+ },
+ {
+  "q": "Do Americans want walkable neighborhoods or big yards?",
+  "a": "In Pew's January 2026 survey, 55% preferred bigger houses farther apart and 44% smaller houses within walking distance of stores. NAR's 2023 survey found 78% would pay more for walkability, but 74% also valued easy highway access.",
+  "section": "costs"
+ },
+ {
+  "q": "What percentage of retail sales is online?",
+  "a": "E-commerce was 17.9% of US retail sales in the third quarter of 2026, seasonally adjusted, according to the Census Bureau. It was 10.9% in the fourth quarter of 2019.",
+  "section": "next"
+ },
+ {
+  "q": "Are dead malls being turned into apartments?",
+  "a": "A JLL analysis of 153 US mall redevelopments found housing was the most common addition, in 53.5% of projects. Examples include 328 apartments on a former Sears site in Lynnwood, Washington and 575 at Garden State Plaza in Paramus, New Jersey.",
+  "section": "next"
+ }
+]

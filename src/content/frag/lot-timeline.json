@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1923",
+  "label": "First parking minimum",
+  "detail": "Columbus, Ohio adopts the first known off-street parking requirement for new apartments.",
+  "source_url": "https://ctmirror.org/2026/07/08/housing-parking-minimums-cities-states/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "2005",
+  "label": "The High Cost of Free Parking",
+  "detail": "UCLA's Donald Shoup publishes The High Cost of Free Parking (APA Planners Press), arguing for priced curb parking and no off-street requirements.",
+  "source_url": "https://planning.org/planning/2018/oct/parkingpricetherapy/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009",
+  "label": "Retrofitting Suburbia published",
+  "detail": "Ellen Dunham-Jones and June Williamson publish Retrofitting Suburbia (Wiley).",
+  "source_url": "https://retrofittingsuburbia.com/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2012",
+  "label": "Parking lots modeled nationwide",
+  "detail": "A USGS model estimates 20.13% of US commercial land in the lower 48 is parking lot.",
+  "source_url": "https://stormwater.wef.org/2019/06/usgs-estimates-impervious-parking-lot-coverage-for-all-3109-u-s-counties/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017",
+  "label": "Buffalo drops minimums",
+  "detail": "Buffalo's Green Code makes it the first US city to drop parking minimums citywide.",
+  "source_url": "https://www.buffalo.edu/ubnow/stories/2021/06/conversation-hess-parking-reform.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020",
+  "label": "E-commerce spike",
+  "detail": "Online sales jump to 16.0% of US retail in the second quarter of 2020.",
+  "source_url": "https://fred.stlouisfed.org/data/ECOMPCTSA",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022",
+  "label": "Pedestrian deaths peak",
+  "detail": "US pedestrian deaths reach 7,522, a 40-year high.",
+  "source_url": "https://www.smartgrowthamerica.org/knowledge-hub/news/dangerous-by-design-2024/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-09-22",
+  "label": "California AB 2097 signed",
+  "detail": "California bars parking minimums for most projects within half a mile of major transit, effective January 1, 2023.",
+  "source_url": "https://en.wikipedia.org/wiki/California_Assembly_Bill_2097_(2022)",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-07-16",
+  "label": "Chicago votes on parking",
+  "detail": "Chicago's council drops parking minimums within a quarter mile of CTA rail and bus lines.",
+  "source_url": "https://www.strongtowns.org/journal/2025-8-7-chicago-and-denver-just-ditched-parking-mandatesheres-why-it-matters",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-03-19",
+  "label": "Pew preference survey",
+  "detail": "Pew finds 55% of Americans prefer spread-out communities with bigger houses, 44% walkable ones.",
+  "source_url": "https://www.pewresearch.org/short-reads/2026/03/19/majority-of-americans-prefer-spread-out-communities-with-big-houses/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-07-14",
+  "label": "Third straight decline",
+  "detail": "GHSA projects 6,732 US pedestrian deaths for 2025, down 7% and the third annual decline.",
+  "source_url": "https://www.ghsa.org/news/us-pedestrian-deaths-fall-third-straight-year",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-11-19",
+  "label": "E-commerce at 17.9%",
+  "detail": "The Census Bureau reports online sales at 17.9% of US retail in the third quarter of 2026.",
+  "source_url": "https://www.census.gov/retail/ecommerce.html",
+  "era": "2000-now"
+ }
+]

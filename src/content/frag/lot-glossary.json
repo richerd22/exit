@@ -1,0 +1,92 @@
+[
+ {
+  "term": "Parking minimum",
+  "definition": "A zoning rule requiring a set number of off-street parking spaces per home, seat or unit of floor area.",
+  "section": "parking",
+  "source_url": "https://ctmirror.org/2026/07/08/housing-parking-minimums-cities-states/"
+ },
+ {
+  "term": "Unbundled parking",
+  "definition": "Charging for a parking space separately from the rent of an apartment or shop.",
+  "section": "parking",
+  "source_url": "https://www.buffalo.edu/ubnow/stories/2021/06/conversation-hess-parking-reform.html"
+ },
+ {
+  "term": "Major transit stop",
+  "definition": "In California law, the type of transit stop that triggers AB 2097's ban on parking minimums within half a mile; widened in 2024 to include 20-minute service.",
+  "section": "parking",
+  "source_url": "https://en.wikipedia.org/wiki/California_Assembly_Bill_2097_(2022)"
+ },
+ {
+  "term": "Hardship exception",
+  "definition": "The clause in California's AB 2097 that lets a city keep a parking requirement if it can show evidence of harm.",
+  "section": "parking",
+  "source_url": "https://en.wikipedia.org/wiki/California_Assembly_Bill_2097_(2022)"
+ },
+ {
+  "term": "Impervious surface",
+  "definition": "Pavement or roof that sheds rain instead of letting it soak into the ground.",
+  "section": "parking",
+  "source_url": "https://stormwater.wef.org/2019/06/usgs-estimates-impervious-parking-lot-coverage-for-all-3109-u-s-counties/"
+ },
+ {
+  "term": "Stroad",
+  "definition": "A wide, fast arterial lined with driveways to strip malls and drive-throughs that tries to work as both a street and a road.",
+  "section": "costs",
+  "source_url": "https://en.wikipedia.org/wiki/Stroad"
+ },
+ {
+  "term": "Arterial",
+  "definition": "A road class meant to carry through traffic between areas; most pedestrian deaths in the AAA Foundation's case cities happened on them.",
+  "section": "costs",
+  "source_url": "https://newsroom.aaa.com/wp-content/uploads/2025/02/AAAFTS_Pedestrian-Fatalities-Urban-Arterials-at-Night_Final-Report.pdf"
+ },
+ {
+  "term": "Design speed",
+  "definition": "The speed a road's geometry invites, often above the posted limit.",
+  "section": "costs",
+  "source_url": "https://en.wikipedia.org/wiki/Stroad"
+ },
+ {
+  "term": "FARS",
+  "definition": "NHTSA's Fatality Analysis Reporting System, the federal census of fatal crashes.",
+  "section": "costs",
+  "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813727"
+ },
+ {
+  "term": "Value per acre",
+  "definition": "Taxable value divided by land area, used by Urban3 to compare a big box with a downtown building.",
+  "section": "costs",
+  "source_url": "https://www.minnpost.com/cityscape/2021/02/per-acre-analysis-a-unique-way-of-looking-an-urban-economics/"
+ },
+ {
+  "term": "Urban heat island",
+  "definition": "A built-up area that is warmer than the countryside around it.",
+  "section": "costs",
+  "source_url": "https://www.epa.gov/sites/default/files/2016-09/documents/heat_island_4-page_brochure_508_120413.pdf"
+ },
+ {
+  "term": "Permeable pavement",
+  "definition": "Paving with pores that lets rain soak through, cutting runoff.",
+  "section": "costs",
+  "source_url": "https://19january2021snapshot.epa.gov/heatislands/using-cool-pavements-reduce-heat-islands_.html"
+ },
+ {
+  "term": "Retrofitting",
+  "definition": "Redeveloping, reinhabiting or regreening suburban property such as dead malls, office parks and parking lots.",
+  "section": "next",
+  "source_url": "https://retrofittingsuburbia.com/"
+ },
+ {
+  "term": "Unanchored strip center",
+  "definition": "A small open-air shopping center without a grocery store or big-box anchor.",
+  "section": "next",
+  "source_url": "https://www.icsc.com/news-and-views/icsc-exchange/surprise-unanchored-strip-centers-are-popular-with-investors"
+ },
+ {
+  "term": "E-commerce share",
+  "definition": "Online retail sales as a percent of all retail sales, seasonally adjusted, published quarterly by the Census Bureau.",
+  "section": "next",
+  "source_url": "https://www.census.gov/retail/ecommerce.html"
+ }
+]

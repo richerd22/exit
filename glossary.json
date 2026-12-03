@@ -1,0 +1,752 @@
+[
+ {
+  "term": "5:30 Kickback",
+  "definition": "Drury Hotels' free nightly spread of dinnertime snacks, cold drinks, beer, wine and mixed drinks, 5:30 to 7 p.m., with local limits on alcohol.",
+  "section": "expect",
+  "source_url": "https://www.druryhotels.com/about/amenities"
+ },
+ {
+  "term": "Accelerated depreciation",
+  "definition": "Tax methods that front-load deductions into a building's early years, such as double-declining balance and sum-of-the-years'-digits, allowed for new buildings from 1954.",
+  "section": "history",
+  "source_url": "https://www.ebsco.com/research-starters/history/us-tax-laws-allow-accelerated-depreciation"
+ },
+ {
+  "term": "ACSI",
+  "definition": "American Customer Satisfaction Index, 0-100 scores built from consumer surveys; its 2026 travel study put lodging at 77.",
+  "section": "best",
+  "source_url": "https://www.moneytalksnews.com/these-are-best-and-worst-hotel-brands-in-america-in-ranked-by-guests/"
+ },
+ {
+  "term": "ADR (average daily rate)",
+  "definition": "Room revenue divided by rooms sold.",
+  "section": "hotels",
+  "source_url": "https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar"
+ },
+ {
+  "term": "Anchor",
+  "definition": "A large tenant, often a department store, that takes the biggest share of a center and usually sits at its ends.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Area of protection (AOP)",
+  "definition": "A franchise clause limiting competition from other hotels of the same brand nearby; it usually covers only that brand, not sister brands.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4091689.html"
+ },
+ {
+  "term": "Arterial",
+  "definition": "A road class meant to carry through traffic between areas; most pedestrian deaths in the AAA Foundation's case cities happened on them.",
+  "section": "costs",
+  "source_url": "https://newsroom.aaa.com/wp-content/uploads/2025/02/AAAFTS_Pedestrian-Fatalities-Urban-Arterials-at-Night_Final-Report.pdf"
+ },
+ {
+  "term": "Big box",
+  "definition": "A large, plain, single-story store that sells at volume with stock on the sales floor and parking in front; Home Depot's average store is about 104,000 sq ft plus a garden center (2025).",
+  "section": "boxes",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/many-stores-does-home-depot-002837601.html"
+ },
+ {
+  "term": "Bright Side Breakfast",
+  "definition": "La Quinta's free daily breakfast, with waffles, eggs and breakfast meats; offerings vary by hotel.",
+  "section": "expect",
+  "source_url": "https://www.wyndhamhotels.com/laquinta/about-us"
+ },
+ {
+  "term": "Burma-Shave signs",
+  "definition": "Serial roadside signs, one line per board. Wall Drug modeled its first free-ice-water signs on them in 1936.",
+  "section": "famous",
+  "source_url": "https://walldrug.com/about-us"
+ },
+ {
+  "term": "CAM (common area maintenance)",
+  "definition": "The work of maintaining a property's common areas; the costs are typically charged back to tenants.",
+  "section": "strip",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Cannibalization",
+  "definition": "A new store taking sales from the same chain's nearby store.",
+  "section": "tenants",
+  "source_url": "https://www.placer.ai/guides/retail-site-selection"
+ },
+ {
+  "term": "Cap rate",
+  "definition": "Annual income divided by price; Green Street's 2026 estimates run from 5.2% for A++ malls to 15.5% for B malls.",
+  "section": "dead-malls",
+  "source_url": "https://www.lincolninst.edu/app/uploads/2026/10/The-State-of-the-U.S.-Mall-Market.pdf"
+ },
+ {
+  "term": "Category killer",
+  "definition": "A chain that dominates one product category so thoroughly that competitors close; Toys \"R\" Us is described as the first.",
+  "section": "boxes",
+  "source_url": "https://www.history.com/news/toys-r-us-closing-legacy"
+ },
+ {
+  "term": "Champagne-glass tub",
+  "definition": "A 7-foot whirlpool shaped like a champagne glass, introduced in the Poconos in 1983 or 1984 depending on the source.",
+  "section": "themed",
+  "source_url": "https://en.wikipedia.org/wiki/Morris_Wilkins"
+ },
+ {
+  "term": "Cloverleaf",
+  "definition": "An interchange where loop ramps carry left turns; a full cloverleaf has four loops, a partial one fewer.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Co-tenancy clause",
+  "definition": "Lease language that cuts a tenant's rent, or lets it leave, if an anchor closes or too many other stores go dark.",
+  "section": "strip",
+  "source_url": "https://propertymetrics.com/blog/cotenancy/"
+ },
+ {
+  "term": "Collection brand",
+  "definition": "Also called a soft brand: a brand that lets a hotel keep its own name, such as Autograph Collection; usually cheaper in fees than the same parent's other brands.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4102506.html"
+ },
+ {
+  "term": "Community center",
+  "definition": "A center of 125,000-400,000 sq ft with two or more anchors such as a discount store, supermarket or drugstore (ICSC, 2017).",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Consecutive exit numbering",
+  "definition": "The older method of numbering exits 1, 2, 3 in order from the route's southern or western end; the 2009 MUTCD says it shall not be used.",
+  "section": "highway",
+  "source_url": "https://www.fhwa.dot.gov/programadmin/interstate.cfm"
+ },
+ {
+  "term": "Controlled access",
+  "definition": "A highway entered only at interchanges, grade-separated from every railroad and crossroad. The Interstate System is built this way; the Breezewood connection on US 30 is not.",
+  "section": "famous",
+  "source_url": "https://highways.dot.gov/highway-history/interstate-system/50th-anniversary/interstate-frequently-asked-questions"
+ },
+ {
+  "term": "Couples' resort",
+  "definition": "A Poconos resort for couples only, built around themed rooms such as heart-shaped tubs and champagne-glass whirlpools.",
+  "section": "themed",
+  "source_url": "https://inquirer.com/news/pennsylvania/pocono-palace-closing-pretty-good-hotel-tour-20240413.html"
+ },
+ {
+  "term": "Dead mall",
+  "definition": "A mall that has closed or is failing; the subject of the archive deadmalls.com, online since 2000.",
+  "section": "dead-malls",
+  "source_url": "http://www.deadmalls.com/"
+ },
+ {
+  "term": "Decorated shed",
+  "definition": "A generic building whose meaning comes from signs and applied ornament, from Learning from Las Vegas (1972).",
+  "section": "look",
+  "source_url": "https://99percentinvisible.org/article/lessons-sin-city-architecture-ducks-versus-decorated-sheds/"
+ },
+ {
+  "term": "Design speed",
+  "definition": "The speed a road's geometry invites, often above the posted limit.",
+  "section": "costs",
+  "source_url": "https://en.wikipedia.org/wiki/Stroad"
+ },
+ {
+  "term": "Diamond interchange",
+  "definition": "Two intersections on the crossroad, one each side of the highway, joined by two diagonal exit ramps and two diagonal entry ramps; often signalized.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Drive-in market",
+  "definition": "A 1920s Los Angeles building type: a cluster of food stalls set back behind a forecourt where shoppers parked. The first, Ye Market Place in Glendale, opened in 1924.",
+  "section": "history",
+  "source_url": "https://thereader.mitpress.mit.edu/drive-in-markets-of-the-1920s/"
+ },
+ {
+  "term": "Duck",
+  "definition": "A building whose form is its symbol, named for the Big Duck on Long Island.",
+  "section": "look",
+  "source_url": "https://99percentinvisible.org/article/lessons-sin-city-architecture-ducks-versus-decorated-sheds/"
+ },
+ {
+  "term": "E-commerce share",
+  "definition": "Online retail sales as a percent of all retail sales, seasonally adjusted, published quarterly by the Census Bureau.",
+  "section": "next",
+  "source_url": "https://www.census.gov/retail/ecommerce.html"
+ },
+ {
+  "term": "Economic Opportunity Development District (EODD)",
+  "definition": "A West Virginia special district used to finance infrastructure for development, as at University Town Centre near Morgantown.",
+  "section": "famous",
+  "source_url": "https://monongaliacountyclerk.com/myfiles/Public_Notices/2023-05-24-EODD-Application-University-Town-Centre-EODD-5-3-2023.pdf"
+ },
+ {
+  "term": "Edge city",
+  "definition": "Joel Garreau's 1991 term for a suburban hub with 5 million sq ft or more of office space, 600,000 sq ft or more of retail and more jobs than bedrooms.",
+  "section": "mall",
+  "source_url": "https://en.wikipedia.org/wiki/Edge_city"
+ },
+ {
+  "term": "EIFS",
+  "definition": "Exterior insulation and finish systems; brought to the US by Dryvit in 1969.",
+  "section": "look",
+  "source_url": "https://www.bdcnetwork.com/building-team/architects/article/55147822/how-eifs-came-to-america"
+ },
+ {
+  "term": "Enclosed mall",
+  "definition": "An inward-facing, climate-controlled shopping center. Southdale in Edina, Minnesota, opened in 1956 as the first in the US.",
+  "section": "history",
+  "source_url": "https://www.richmondfed.org/publications/research/econ_focus/2022/q3_economic_history"
+ },
+ {
+  "term": "Euclidean zoning",
+  "definition": "Zoning that separates land uses such as housing, retail and industry into separate districts, named for the 1926 Supreme Court case Village of Euclid v. Ambler Realty, not the mathematician.",
+  "section": "history",
+  "source_url": "https://www.scotusblog.com/2026/10/when-the-supreme-court-blessed-zoning/"
+ },
+ {
+  "term": "Evening Reception",
+  "definition": "Embassy Suites' nightly hour and a half of light bites and two free drinks for guests 21 and over.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/food-beverage/embassy-suites-by-hilton-evening-reception-is-the-ultimate-travel-perk"
+ },
+ {
+  "term": "Express Start",
+  "definition": "Holiday Inn Express's branded free breakfast bar, rolled out to about 1,200 hotels in early 2003 with a signature cinnamon roll.",
+  "section": "expect",
+  "source_url": "https://www.hotel-online.com/News/PR2003_1st/Mar03_HIBreakfast.html"
+ },
+ {
+  "term": "Fantasy suite",
+  "definition": "A motel room built around a theme, such as Arabian Nights or Caesar's Court, usually with a whirlpool.",
+  "section": "themed",
+  "source_url": "https://www.startribune.com/bizbeat-burnsville-makes-way-for-new-businesses/134363388"
+ },
+ {
+  "term": "FARS",
+  "definition": "NHTSA's Fatality Analysis Reporting System, the federal census of fatal crashes.",
+  "section": "costs",
+  "source_url": "https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813727"
+ },
+ {
+  "term": "Federal share",
+  "definition": "The part of Interstate construction paid by the federal government: 90%, and up to 95% in western states with large areas of untaxed public land.",
+  "section": "highway",
+  "source_url": "https://highways.dot.gov/history/interstate-system/interstate-frequently-asked-questions"
+ },
+ {
+  "term": "Federal-aid funds",
+  "definition": "Federal highway money given to states under the Federal-Aid Highway Act.",
+  "section": "famous",
+  "source_url": "https://highways.dot.gov/highway-history/general-highway-history/rambler/ask-rambler-why-does-interstate-system-include-toll"
+ },
+ {
+  "term": "Flag",
+  "definition": "Industry slang for the brand on a hotel.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4091689.html"
+ },
+ {
+  "term": "Foodservice",
+  "definition": "Prepared food sold in a convenience store; 28.5% of in-store sales and 38.9% of in-store gross profit in 2025.",
+  "section": "services",
+  "source_url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-$340-billion"
+ },
+ {
+  "term": "Franchisee",
+  "definition": "The owner of a branded hotel, who carries most of the risk and pays the brand's fees.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4091689.html"
+ },
+ {
+  "term": "Fueling position",
+  "definition": "One spot at a pump where a vehicle can fuel. Buc-ee's Luling store opened in 2024 with 120.",
+  "section": "famous",
+  "source_url": "https://www.10news.com/business/company-news/texas-reclaims-having-the-worlds-largest-buc-ees-location"
+ },
+ {
+  "term": "Full-cutoff fixture",
+  "definition": "A light fixture that sends no light above the horizontal, producing less glare than semicutoff types.",
+  "section": "look",
+  "source_url": "https://www.lrc.rpi.edu/programs/NLPIP/PDF/VIEW/SRParking.pdf"
+ },
+ {
+  "term": "Full-service hotel",
+  "definition": "The older, larger hotel model; Marriott's ran 300 to 500 rooms.",
+  "section": "hotels",
+  "source_url": "https://costar.com/article/1099277394/tracking-the-origins-of-the-select-service-hotel"
+ },
+ {
+  "term": "GLA (gross leasable area)",
+  "definition": "The floor area tenants lease and pay rent on; the standard measure of a shopping center's size.",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Gross leasable area (GLA)",
+  "definition": "The floor area a mall can rent to tenants; mall size claims often mix it with total area.",
+  "section": "best",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_largest_shopping_malls_in_the_United_States"
+ },
+ {
+  "term": "Ground lease",
+  "definition": "Renting the land under a pad site instead of buying it, with a lower up-front cost.",
+  "section": "strip",
+  "source_url": "https://en.wikipedia.org/wiki/Pad_site"
+ },
+ {
+  "term": "Hampton Guarantee",
+  "definition": "Hampton's 100% satisfaction promise, first offered in 1989.",
+  "section": "expect",
+  "source_url": "https://www.hotel-online.com/news/limited-service-pioneer-hampton-inns-now-has-800-properties-oct-1998"
+ },
+ {
+  "term": "Hardship exception",
+  "definition": "The clause in California's AB 2097 that lets a city keep a parking requirement if it can show evidence of harm.",
+  "section": "parking",
+  "source_url": "https://en.wikipedia.org/wiki/California_Assembly_Bill_2097_(2022)"
+ },
+ {
+  "term": "Impervious surface",
+  "definition": "Pavement or roof that sheds rain instead of letting it soak into the ground.",
+  "section": "parking",
+  "source_url": "https://stormwater.wef.org/2019/06/usgs-estimates-impervious-parking-lot-coverage-for-all-3109-u-s-counties/"
+ },
+ {
+  "term": "In-store sales",
+  "definition": "Everything a convenience store sells other than fuel; in 2025 it earned most of the US industry's gross profit.",
+  "section": "services",
+  "source_url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-$340-billion"
+ },
+ {
+  "term": "Inline store",
+  "definition": "A standard shop along a mall's corridors, between the anchors.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Interchange",
+  "definition": "A junction where ramps carry traffic between two roads crossing at different levels, so traffic on the main line never stops.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Interstate oasis",
+  "definition": "A facility off the Interstate right-of-way offering products and services to travelers, under a program set up by the 2005 SAFETEA-LU act.",
+  "section": "highway",
+  "source_url": "https://highways.dot.gov/history/interstate-system/interstate-frequently-asked-questions"
+ },
+ {
+  "term": "Jump team",
+  "definition": "A Waffle House crew sent with generators to reopen restaurants after a storm.",
+  "section": "services",
+  "source_url": "https://www.npr.org/transcripts/647559570"
+ },
+ {
+  "term": "Liminal space (aesthetic)",
+  "definition": "Internet genre of images of empty or abandoned places that feel uneasy yet familiar; got its start on 4chan in 2019.",
+  "section": "look",
+  "source_url": "https://ebsco.com/research-starters/religion-and-philosophy/liminal-space-aesthetic"
+ },
+ {
+  "term": "Logo panel",
+  "definition": "One business's logo on a Specific Service sign; the 2009 MUTCD allows no more than six per sign.",
+  "section": "services",
+  "source_url": "https://mutcd.fhwa.dot.gov/HTM/2009/part2/part2j.htm"
+ },
+ {
+  "term": "Love hotel",
+  "definition": "A Japanese short-stay hotel rented by the hour, often themed; the term dates from the late 1960s or early 1970s.",
+  "section": "themed",
+  "source_url": "https://www.nippon.com/en/views/b02701/"
+ },
+ {
+  "term": "Loyalty fee",
+  "definition": "A fee a hotel pays toward the brand's rewards program; its share of rooms revenue has risen as membership grew.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4102506.html"
+ },
+ {
+  "term": "Madonna pink",
+  "definition": "The signature pink of the Madonna Inn in San Luis Obispo, California.",
+  "section": "themed",
+  "source_url": "https://pbssocal.org/shows/artbound/think-pink-the-madonna-inn-san-luis-obispos-kitsch-castle"
+ },
+ {
+  "term": "Major transit stop",
+  "definition": "In California law, the type of transit stop that triggers AB 2097's ban on parking minimums within half a mile; widened in 2024 to include 20-minute service.",
+  "section": "parking",
+  "source_url": "https://en.wikipedia.org/wiki/California_Assembly_Bill_2097_(2022)"
+ },
+ {
+  "term": "Mallsoft",
+  "definition": "A strain of vaporwave that blends the sound of a shopping center with slowed muzak; the critic Simon Chandler called Cat System Corp's Palm Mall \"perhaps the definitive mallsoft album.\"",
+  "section": "dead-malls",
+  "source_url": "https://daily.bandcamp.com/features/the-mall-nostalgia-and-the-loss-of-innocence-an-interview-with-corp"
+ },
+ {
+  "term": "Medtail",
+  "definition": "Medical tenants such as outpatient clinics, physical therapy centers and MRI facilities in retail space; a term from a CBRE broker.",
+  "section": "tenants",
+  "source_url": "https://www.bisnow.com/news/national/retail/healthcare-qsr-service-oriented-retail-have-made-strip-malls-strong-e-commerce-resistant-performers-80023"
+ },
+ {
+  "term": "Mesopic",
+  "definition": "Vision in which both rods and cones do the seeing, as at the outdoor lighting levels set by IESNA RP-20-98.",
+  "section": "look",
+  "source_url": "https://www.lrc.rpi.edu/programs/NLPIP/PDF/VIEW/SRParking.pdf"
+ },
+ {
+  "term": "Milepost exit numbering",
+  "definition": "Numbering each exit by the milepost it sits at, counted from the route's southern or western end in each state; required by the 2009 MUTCD, which calls it the reference location sign method.",
+  "section": "highway",
+  "source_url": "https://mutcd.fhwa.dot.gov/htm/2009/part2/part2e.htm"
+ },
+ {
+  "term": "Minimum parking requirement",
+  "definition": "A zoning rule setting the least number of off-street parking spaces a building must provide. Columbus, Ohio, wrote the first one in 1923.",
+  "section": "history",
+  "source_url": "https://www.worksinprogress.news/p/the-prophet-of-parking"
+ },
+ {
+  "term": "Moon pool",
+  "definition": "An opening in the floor of an underwater habitat, used to enter from the water; how guests enter Jules' Undersea Lodge.",
+  "section": "themed",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/107402-first-underwater-hotel"
+ },
+ {
+  "term": "NAGSI",
+  "definition": "J.D. Power's North America Hotel Guest Satisfaction Index, scoring hotel brands within price segments on a 1,000-point scale across seven areas.",
+  "section": "best",
+  "source_url": "https://www.hospitalitynet.org/news/4133492/great-guest-rooms-improved-hotel-upkeep-drive-surge-in-hotel-guest-satisfaction-jd-power-finds"
+ },
+ {
+  "term": "Natural breakpoint",
+  "definition": "Annual base rent divided by the agreed percentage; sales above it trigger percentage rent.",
+  "section": "strip",
+  "source_url": "https://www.northmarq.com/insights/knowledge-center/understanding-percentage-rent-commercial-real-estate"
+ },
+ {
+  "term": "Necessity center",
+  "definition": "A shopping center built around daily-needs tenants such as restaurants, nail salons, dry cleaners, hair salons and grocery stores.",
+  "section": "tenants",
+  "source_url": "https://chainstoreage.com/real-estate/risk-averse-strip-mall-landlords-seek-internet-proof-renters-smaller-spaces"
+ },
+ {
+  "term": "Neighborhood center",
+  "definition": "A convenience-oriented center of 30,000-125,000 sq ft, typically anchored by a supermarket, drawing from about 3 miles (ICSC, 2017).",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Non-place",
+  "definition": "Marc Augé's term (1992) for transitory spaces such as airport lounges, train stations and malls, set against places that carry history and meaning.",
+  "section": "look",
+  "source_url": "https://www.architecturalrecord.com/articles/16407-tribute-marc-auge-1935-2023"
+ },
+ {
+  "term": "Occupancy",
+  "definition": "The share of available hotel rooms sold.",
+  "section": "hotels",
+  "source_url": "https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar"
+ },
+ {
+  "term": "Off-price",
+  "definition": "Retailers selling brand-name goods below department-store prices, such as TJX, Ross and Burlington.",
+  "section": "tenants",
+  "source_url": "https://retaildive.com/news/off-price-retailers-take-market-share-tjx-ross-burlington/813868/"
+ },
+ {
+  "term": "Old PA Pike Trail",
+  "definition": "A recreation trail on the abandoned stretch of the original Pennsylvania Turnpike, pitched by local leaders as part of Breezewood's next economy.",
+  "section": "famous",
+  "source_url": "https://www.axios.com/local/pittsburgh/2025/02/27/pa-turnpike-eliminate-breezewood-detour"
+ },
+ {
+  "term": "Open-road tolling",
+  "definition": "Cashless toll collection without booths. The Pennsylvania Turnpike's move to it helped prompt the direct-link plan at Breezewood.",
+  "section": "famous",
+  "source_url": "https://www.unionprogress.com/2024/09/25/breezewood-area-supports-pennsylvania-turnpike-push-for-direct-link-to-interstate-70/"
+ },
+ {
+  "term": "Operator",
+  "definition": "The company that runs a hotel day to day: either the brand (brand-managed) or a third-party management company.",
+  "section": "hotels",
+  "source_url": "https://www.cbre.com/insights/articles/the-cost-of-franchising-core-and-soft"
+ },
+ {
+  "term": "Outparcel (pad site)",
+  "definition": "A freestanding lot at the front of a shopping center, typically a bank, fast-food or casual-dining restaurant.",
+  "section": "strip",
+  "source_url": "https://en.wikipedia.org/wiki/Pad_site"
+ },
+ {
+  "term": "Parclo",
+  "definition": "A partial cloverleaf: any cloverleaf with fewer than four loop ramps.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Parking minimum",
+  "definition": "A zoning rule requiring a set number of off-street parking spaces per home, seat or unit of floor area.",
+  "section": "parking",
+  "source_url": "https://ctmirror.org/2026/07/08/housing-parking-minimums-cities-states/"
+ },
+ {
+  "term": "Passive loss rules",
+  "definition": "Limits introduced by the Tax Reform Act of 1986 on using real estate losses to offset other income.",
+  "section": "history",
+  "source_url": "https://www.everycrsreport.com/reports/RL30163.html"
+ },
+ {
+  "term": "Percentage (overage) rent",
+  "definition": "Extra rent owed as a share of a tenant's sales above a breakpoint.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Percentage rent",
+  "definition": "Rent owed on top of minimum rent once a tenant's sales pass a breakpoint; Simon's filings call it overage rent.",
+  "section": "strip",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Permeable pavement",
+  "definition": "Paving with pores that lets rain soak through, cutting runoff.",
+  "section": "costs",
+  "source_url": "https://19january2021snapshot.epa.gov/heatislands/using-cool-pavements-reduce-heat-islands_.html"
+ },
+ {
+  "term": "Pipeline",
+  "definition": "Hotel rooms signed or under construction but not yet open.",
+  "section": "hotels",
+  "source_url": "https://finviz.com/news/305339/marriott-international-reports-fourth-quarter-and-full-year-2025-results"
+ },
+ {
+  "term": "Power center",
+  "definition": "ICSC: a 250,000-600,000 sq ft center with three or more category-dominant anchors filling 70-90% of the space and only a few small tenants.",
+  "section": "boxes",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Preliminary engineering",
+  "definition": "The early design phase of a road project. At Breezewood it began in April 2026 and runs through 2029.",
+  "section": "famous",
+  "source_url": "https://www.monvalleyindependent.com/2026/04/24/turnpike-starts-engineering-work-for-updated-breezewood-i-70-interchange/"
+ },
+ {
+  "term": "Prototype",
+  "definition": "A chain's standard store design, repeated across locations and adapted to each lot.",
+  "section": "look",
+  "source_url": "https://sec.gov/Archives/edgar/data/29534/000155837022003921/dg-20220128x10k.htm"
+ },
+ {
+  "term": "Redlining",
+  "definition": "The Home Owners' Loan Corporation's grading of neighborhoods A to D, with D shaded red as hazardous. The FHA adopted the appraisal method.",
+  "section": "history",
+  "source_url": "https://moodle.brynmawr.edu/pluginfile.php/32897/mod_resource/content/1/Jackson%2C%20Kenneth%20T%20_1987_Federal%20Subsidy%20and%20the%20American%20Dream.pdf"
+ },
+ {
+  "term": "Regional mall",
+  "definition": "ICSC: an enclosed general-merchandise or fashion center of 400,000-800,000 sq ft with stores facing a common walkway and at least two anchors.",
+  "section": "mall",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Restrictive covenant",
+  "definition": "A deed clause barring sale to certain groups. The FHA endorsed them into the 1940s.",
+  "section": "history",
+  "source_url": "https://moodle.brynmawr.edu/pluginfile.php/32897/mod_resource/content/1/Jackson%2C%20Kenneth%20T%20_1987_Federal%20Subsidy%20and%20the%20American%20Dream.pdf"
+ },
+ {
+  "term": "Retrofitting",
+  "definition": "Redeveloping, reinhabiting or regreening suburban property such as dead malls, office parks and parking lots.",
+  "section": "next",
+  "source_url": "https://retrofittingsuburbia.com/"
+ },
+ {
+  "term": "RevPAR",
+  "definition": "Revenue per available room: occupancy times average daily rate.",
+  "section": "hotels",
+  "source_url": "https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar"
+ },
+ {
+  "term": "Right-of-way",
+  "definition": "The land owned for the highway itself; on the Interstate it must stay free of commercial services under 23 U.S.C. 111, apart from narrow exemptions and state-run vending machines.",
+  "section": "highway",
+  "source_url": "https://www.law.cornell.edu/uscode/text/23/111"
+ },
+ {
+  "term": "Right-of-way acquisition",
+  "definition": "Buying the land a road project needs. At Breezewood it is projected, with construction, for 2033 to 2035.",
+  "section": "famous",
+  "source_url": "https://www.monvalleyindependent.com/2026/04/24/turnpike-starts-engineering-work-for-updated-breezewood-i-70-interchange/"
+ },
+ {
+  "term": "RMU (kiosk or cart)",
+  "definition": "A small, short-term specialty-leasing unit in a mall's common area.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Royalty fee",
+  "definition": "The core franchise fee a hotel pays the brand; Best Western charged none in HVS's 2014 study.",
+  "section": "hotels",
+  "source_url": "https://lodgingmagazine.com/median-franchise-cost-is-11-8-percent-of-rooms-revenue/"
+ },
+ {
+  "term": "Section 113",
+  "definition": "The provision of the Federal-Aid Highway Act of 1956 that allowed an interchange between a free Interstate and an Interstate turnpike only if toll revenue went to retiring the turnpike's debt and tolls then ended.",
+  "section": "famous",
+  "source_url": "https://highways.dot.gov/highway-history/general-highway-history/rambler/ask-rambler-why-does-interstate-system-include-toll"
+ },
+ {
+  "term": "Select-service hotel",
+  "definition": "A hotel that puts less into amenities outside the room, such as a concierge, and more into the room itself; Courtyard is the archetype.",
+  "section": "hotels",
+  "source_url": "https://costar.com/article/1099277394/tracking-the-origins-of-the-select-service-hotel"
+ },
+ {
+  "term": "Shadow anchor",
+  "definition": "A big store such as a Walmart, Target or Home Depot next to, but not part of, a shopping center, which draws shoppers to it.",
+  "section": "boxes",
+  "source_url": "https://chainstoreage.com/real-estate/risk-averse-strip-mall-landlords-seek-internet-proof-renters-smaller-spaces"
+ },
+ {
+  "term": "Specific Service sign",
+  "definition": "The official name for the blue logo sign showing gas, food, lodging, camping, attractions or 24-hour pharmacies near an exit.",
+  "section": "services",
+  "source_url": "https://mutcd.fhwa.dot.gov/HTM/2009/part2/part2j.htm"
+ },
+ {
+  "term": "Spin2 Cycle",
+  "definition": "Home2 Suites' combined fitness room and guest laundry, so guests can work out while their laundry runs.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/home2-suites-by-hilton-fact-sheet"
+ },
+ {
+  "term": "SPUI",
+  "definition": "Single-point urban interchange: all ramps meet at a single point above or below the highway.",
+  "section": "highway",
+  "source_url": "https://www.kurumi.com/roads/interchanges/"
+ },
+ {
+  "term": "Straight-line depreciation",
+  "definition": "Deducting a building's cost in equal yearly amounts over its tax life. Commercial buildings were written off this way over 40 years before 1954.",
+  "section": "history",
+  "source_url": "https://www.everycrsreport.com/reports/RL30163.html"
+ },
+ {
+  "term": "Strip/convenience center",
+  "definition": "An attached row of stores or service outlets managed as one retail entity, with on-site parking usually in front, under 30,000 sq ft of GLA, with no anchor or only a small convenience store, drawing from under 1 mile (ICSC, 2017).",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Stroad",
+  "definition": "A wide, fast arterial lined with driveways to strip malls and drive-throughs that tries to work as both a street and a road.",
+  "section": "costs",
+  "source_url": "https://en.wikipedia.org/wiki/Stroad"
+ },
+ {
+  "term": "Super-regional mall",
+  "definition": "ICSC: a regional-style mall of 800,000 sq ft or more with three or more anchors and a trade area up to 25 miles.",
+  "section": "mall",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Tax increment financing (TIF)",
+  "definition": "Borrowing against the future tax growth a district is expected to produce. The 2013 University Town Centre bill was described as a TIF bill.",
+  "section": "famous",
+  "source_url": "https://wvusports.com/news/2013/5/1/23506_131465962864206841.aspx"
+ },
+ {
+  "term": "Tax shelter",
+  "definition": "An investment whose paper losses can offset an investor's other income. Historian Tom Hanchett argues accelerated depreciation turned shopping-center development into one.",
+  "section": "history",
+  "source_url": "https://www.wilsonquarterly.com/quarterly/undefined/why-america-got-malled"
+ },
+ {
+  "term": "The European Mind Cannot Comprehend This",
+  "definition": "A meme caption, popular from 2023, used on jokes about perceived cultural differences between Europe and the United States.",
+  "section": "famous",
+  "source_url": "https://knowyourmeme.com/memes/the-european-mind-cannot-comprehend-this"
+ },
+ {
+  "term": "Tilt-up",
+  "definition": "Construction with concrete wall panels cast flat on site and tilted into place by crane.",
+  "section": "look",
+  "source_url": "https://www.bdcnetwork.com/home/press-release/55169650/a-tilt-up-construction-primer"
+ },
+ {
+  "term": "Trade area",
+  "definition": "The distance a center draws most of its shoppers from; ICSC uses it to classify center types.",
+  "section": "strip",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Travel center",
+  "definition": "A large truck stop with fuel for cars and trucks, food, showers and truck parking; Pilot, Love's and TravelCenters of America are the national chains.",
+  "section": "services",
+  "source_url": "https://www.businesswire.com/news/home/20260303283294/en/Pilot-Launches-Pilot-eats-to-Fuel-Journeys-with-Food-That-Goes-the-Distance"
+ },
+ {
+  "term": "Triple net (NNN) lease",
+  "definition": "A lease where the tenant pays base rent plus its share of operating expenses, property taxes and insurance.",
+  "section": "strip",
+  "source_url": "https://www.hklaw.com/en/insights/publications/2026/03/who-pays-for-what-understanding-key-differences-in-triple-net"
+ },
+ {
+  "term": "Turndown amenity",
+  "definition": "A treat left when staff prepare the bed at night; DoubleTree's cookie began as one in 1986.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/uploads/2022/04/DoubleTree-by-Hilton-Cookie-Fact-Sheet-1.pdf"
+ },
+ {
+  "term": "Unanchored strip center",
+  "definition": "A small open-air shopping center without a grocery store or big-box anchor.",
+  "section": "next",
+  "source_url": "https://www.icsc.com/news-and-views/icsc-exchange/surprise-unanchored-strip-centers-are-popular-with-investors"
+ },
+ {
+  "term": "Unbundled parking",
+  "definition": "Charging for a parking space separately from the rent of an apartment or shop.",
+  "section": "parking",
+  "source_url": "https://www.buffalo.edu/ubnow/stories/2021/06/conversation-hess-parking-reform.html"
+ },
+ {
+  "term": "Upper midscale",
+  "definition": "The hotel tier between midscale and upscale, home of Hampton and Holiday Inn Express; Hilton credits Hampton with creating it.",
+  "section": "expect",
+  "source_url": "https://stories.hilton.com/hampton-by-hilton-fact-sheet"
+ },
+ {
+  "term": "Urban heat island",
+  "definition": "A built-up area that is warmer than the countryside around it.",
+  "section": "costs",
+  "source_url": "https://www.epa.gov/sites/default/files/2016-09/documents/heat_island_4-page_brochure_508_120413.pdf"
+ },
+ {
+  "term": "Value per acre",
+  "definition": "Taxable value divided by land area, used by Urban3 to compare a big box with a downtown building.",
+  "section": "costs",
+  "source_url": "https://www.minnpost.com/cityscape/2021/02/per-acre-analysis-a-unique-way-of-looking-an-urban-economics/"
+ },
+ {
+  "term": "Waffle House Index",
+  "definition": "An informal green, yellow and red gauge of disaster impact based on whether Waffle House restaurants are fully open, on a limited menu or closed.",
+  "section": "services",
+  "source_url": "https://fortune.com/2026/10/08/waffle-house-index-natural-disaster-relief/"
+ },
+ {
+  "term": "Weaving",
+  "definition": "Traffic entering and leaving the highway crossing paths in the same short stretch, the main flaw of the cloverleaf.",
+  "section": "highway",
+  "source_url": "https://en.wikipedia.org/wiki/Cloverleaf_interchange"
+ },
+ {
+  "term": "Wigwam Village",
+  "definition": "Frank Redford's patented motel of concrete teepee-shaped rooms; seven were built and three survive.",
+  "section": "themed",
+  "source_url": "https://www.nps.gov/places/wigwam-village-motel-6.htm"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "date": "1916-02-29",
+  "label": "First US cloverleaf patent",
+  "detail": "Arthur Hale receives the first US patent for a cloverleaf interchange.",
+  "source_url": "https://en.wikipedia.org/wiki/Cloverleaf_interchange",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1919",
+  "label": "Army transcontinental convoy",
+  "detail": "Eisenhower crosses the country with the Army's first transcontinental motor convoy, July to September.",
+  "source_url": "https://www.fhwa.dot.gov/interstate-70th/history_eisenhower_interstate_system.cfm",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1929",
+  "label": "First US cloverleaf",
+  "detail": "A cloverleaf opens in Woodbridge, New Jersey, where Routes 25 and 4 meet.",
+  "source_url": "https://en.wikipedia.org/wiki/Cloverleaf_interchange",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1955-09",
+  "label": "First Waffle House",
+  "detail": "Joe Rogers Sr. and Tom Forkner open the first Waffle House on Labor Day weekend in Avondale Estates, Georgia.",
+  "source_url": "https://wafflehouse.com/museum",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1956-06-29",
+  "label": "Federal-Aid Highway Act signed",
+  "detail": "Eisenhower signs the act authorizing 41,000 miles and $25 billion for fiscal years 1957 to 1969.",
+  "source_url": "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1958",
+  "label": "Pilot founded",
+  "detail": "Pilot, now a Berkshire Hathaway subsidiary, is founded; it is headquartered in Knoxville, Tennessee.",
+  "source_url": "https://www.businesswire.com/news/home/20260303283294/en/Pilot-Launches-Pilot-eats-to-Fuel-Journeys-with-Food-That-Goes-the-Distance",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1960-01-01",
+  "label": "Rest-area grandfather date",
+  "detail": "State-owned establishments on Interstate right-of-way that existed before this date, run through concessionaires or otherwise, are exempt from 23 U.S.C. 111's ban.",
+  "source_url": "https://www.law.cornell.edu/uscode/text/23/111",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1964",
+  "label": "Love's founded",
+  "detail": "Love's starts as a single filling station in Watonga, Oklahoma.",
+  "source_url": "https://www.loves.com/about-us",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1969",
+  "label": "Cracker Barrel founded",
+  "detail": "Cracker Barrel Old Country Store is founded; it is headquartered in Lebanon, Tennessee.",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465925093663/cbrl-20250801x10k.htm",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1982",
+  "label": "Buc-ee's founded",
+  "detail": "Buc-ee's dates its founding to 1982.",
+  "source_url": "https://buc-ees.com/about/",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1991",
+  "label": "Final Interstate cost estimate",
+  "detail": "The final estimate puts the 42,795-mile construction program at $128.9 billion, $114.3 billion federal.",
+  "source_url": "https://highways.dot.gov/history/interstate-system/interstate-frequently-asked-questions",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2001-01-08",
+  "label": "Pennsylvania exit renumbering",
+  "detail": "PennDOT announces it will convert Interstate exits from sequential to mileage-based numbers.",
+  "source_url": "https://www.truckinginfo.com/news/pennsylvania-to-renumber-exits",
+  "era": "2000-now"
+ },
+ {
+  "date": "2002",
+  "label": "California numbers its exits",
+  "detail": "Caltrans starts numbering freeway exits by miles from the start of each route.",
+  "source_url": "https://dot.ca.gov/programs/safety-programs/exit",
+  "era": "2000-now"
+ },
+ {
+  "date": "2004",
+  "label": "Waffle House Index",
+  "detail": "Craig Fugate, Florida's emergency management chief, devises the index after Hurricane Charley.",
+  "source_url": "https://fortune.com/2026/10/08/waffle-house-index-natural-disaster-relief/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009",
+  "label": "MUTCD requires milepost exit numbers",
+  "detail": "The 2009 MUTCD says exit numbering shall use the milepost-based method and bars consecutive numbering.",
+  "source_url": "https://mutcd.fhwa.dot.gov/htm/2009/part2/part2e.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-09-27",
+  "label": "FHWA rest-area comment request",
+  "detail": "FHWA asks for public comment on commercial activity at Interstate rest areas.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2016-09-27/html/2016-23269.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-06-10",
+  "label": "Largest Buc-ee's opens",
+  "detail": "The Buc-ee's in Luling, Texas, opens at more than 75,000 sq ft with 120 fuel pumps, replacing the chain's first travel center (2003).",
+  "source_url": "https://www.cbsnews.com/texas/news/worlds-largest-buc-ees-luling-texas",
+  "era": "2000-now"
+ }
+]

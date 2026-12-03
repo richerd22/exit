@@ -1,0 +1,122 @@
+[
+ {
+  "q": "Why do drivers on I-70 have to leave the freeway at Breezewood, Pennsylvania?",
+  "options": [
+   "A bridge collapsed in 1970",
+   "Federal law only funded a direct link to a toll road if the tolls ended",
+   "The town owns the road",
+   "Trucks were banned from the Turnpike"
+  ],
+  "answer": 1,
+  "why": "Section 113 of the 1956 Federal-Aid Highway Act tied federal money for the interchange to ending tolls once bonds were paid. The Turnpike kept its tolls, so I-70 meets it via US 30.",
+  "section": "famous"
+ },
+ {
+  "q": "Who took the famous photo of the Breezewood sign strip?",
+  "options": [
+   "Stephen Shore",
+   "Edward Burtynsky",
+   "William Eggleston",
+   "Andreas Gursky"
+  ],
+  "answer": 1,
+  "why": "Burtynsky shot \"Breezewood\" in 2008 from an 80-foot scissor lift for his Oil project. A print sold at Sotheby's in 2017 for $43,750.",
+  "section": "famous"
+ },
+ {
+  "q": "What does a red Waffle House Index mean?",
+  "options": [
+   "Full menu",
+   "Limited menu on a generator",
+   "The restaurant is closed",
+   "Waffles sold out"
+  ],
+  "answer": 2,
+  "why": "Craig Fugate says he devised the informal gauge in 2004: green is a full menu, yellow a limited menu on a generator, red closed.",
+  "section": "services"
+ },
+ {
+  "q": "Odd-numbered Interstates run which way?",
+  "options": [
+   "East-west",
+   "North-south",
+   "Diagonally",
+   "Around cities"
+  ],
+  "answer": 1,
+  "why": "FHWA's grid gives odd numbers to north-south routes and even numbers to east-west ones, lowest in the west and the south.",
+  "section": "highway"
+ },
+ {
+  "q": "When did the first Holiday Inn open, and where?",
+  "options": [
+   "1952, Memphis",
+   "1925, Los Angeles",
+   "1960, Atlanta",
+   "1946, Chicago"
+  ],
+  "answer": 0,
+  "why": "Kemmons Wilson opened it on August 1, 1952, on Summer Avenue in Memphis, with 120 rooms.",
+  "section": "hotels"
+ },
+ {
+  "q": "What was the first enclosed, climate-controlled mall in the US?",
+  "options": [
+   "Mall of America",
+   "Southdale Center",
+   "King of Prussia",
+   "Northland Center"
+  ],
+  "answer": 1,
+  "why": "Southdale opened in Edina, Minnesota, on October 8, 1956. Victor Gruen designed it and later disowned what malls became.",
+  "section": "mall"
+ },
+ {
+  "q": "Which Supreme Court case gave American zoning its name?",
+  "options": [
+   "Plessy v. Ferguson",
+   "Village of Euclid v. Ambler Realty",
+   "Kelo v. New London",
+   "Penn Central v. New York City"
+  ],
+  "answer": 1,
+  "why": "The 1926 decision upheld separating housing, shops and factories into districts, 6-3. That's why it's called Euclidean zoning.",
+  "section": "history"
+ },
+ {
+  "q": "When did Holiday Inn Express start its signature cinnamon roll?",
+  "options": [
+   "1985",
+   "1999",
+   "2003",
+   "2015"
+  ],
+  "answer": 2,
+  "why": "With the Express Start breakfast bar in 2003. Cinnabon-branded rolls followed in 2018.",
+  "section": "expect"
+ },
+ {
+  "q": "Which Poconos resort still has its 7-foot champagne-glass whirlpools?",
+  "options": [
+   "Cove Haven",
+   "Pocono Palace",
+   "Mount Airy",
+   "Farm on the Hill"
+  ],
+  "answer": 0,
+  "why": "Cove Haven still has them. Pocono Palace, which also had them, announced it would close on May 2, 2024.",
+  "section": "themed"
+ },
+ {
+  "q": "In 2021, how did strip center values compare with malls against pre-pandemic levels, per Green Street?",
+  "options": [
+   "Strips down 13%, malls up 1%",
+   "Strips up 13%, malls up 1%",
+   "Both down 20%",
+   "Malls up 13%, strips flat"
+  ],
+  "answer": 1,
+  "why": "Strip centers were up 13% and malls 1%, helped by grocery anchors and service tenants that bring weekly visits.",
+  "section": "strip"
+ }
+]

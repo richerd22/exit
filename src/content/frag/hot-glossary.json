@@ -1,0 +1,80 @@
+[
+ {
+  "term": "Select-service hotel",
+  "definition": "A hotel that puts less into amenities outside the room, such as a concierge, and more into the room itself; Courtyard is the archetype.",
+  "section": "hotels",
+  "source_url": "https://costar.com/article/1099277394/tracking-the-origins-of-the-select-service-hotel"
+ },
+ {
+  "term": "Full-service hotel",
+  "definition": "The older, larger hotel model; Marriott's ran 300 to 500 rooms.",
+  "section": "hotels",
+  "source_url": "https://costar.com/article/1099277394/tracking-the-origins-of-the-select-service-hotel"
+ },
+ {
+  "term": "Flag",
+  "definition": "Industry slang for the brand on a hotel.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4091689.html"
+ },
+ {
+  "term": "Franchisee",
+  "definition": "The owner of a branded hotel, who carries most of the risk and pays the brand's fees.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4091689.html"
+ },
+ {
+  "term": "Operator",
+  "definition": "The company that runs a hotel day to day: either the brand (brand-managed) or a third-party management company.",
+  "section": "hotels",
+  "source_url": "https://www.cbre.com/insights/articles/the-cost-of-franchising-core-and-soft"
+ },
+ {
+  "term": "Area of protection (AOP)",
+  "definition": "A franchise clause limiting competition from other hotels of the same brand nearby; it usually covers only that brand, not sister brands.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4091689.html"
+ },
+ {
+  "term": "Royalty fee",
+  "definition": "The core franchise fee a hotel pays the brand; Best Western charged none in HVS's 2014 study.",
+  "section": "hotels",
+  "source_url": "https://lodgingmagazine.com/median-franchise-cost-is-11-8-percent-of-rooms-revenue/"
+ },
+ {
+  "term": "Loyalty fee",
+  "definition": "A fee a hotel pays toward the brand's rewards program; its share of rooms revenue has risen as membership grew.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4102506.html"
+ },
+ {
+  "term": "Collection brand",
+  "definition": "Also called a soft brand: a brand that lets a hotel keep its own name, such as Autograph Collection; usually cheaper in fees than the same parent's other brands.",
+  "section": "hotels",
+  "source_url": "https://www.hospitalitynet.org/opinion/4102506.html"
+ },
+ {
+  "term": "Pipeline",
+  "definition": "Hotel rooms signed or under construction but not yet open.",
+  "section": "hotels",
+  "source_url": "https://finviz.com/news/305339/marriott-international-reports-fourth-quarter-and-full-year-2025-results"
+ },
+ {
+  "term": "Occupancy",
+  "definition": "The share of available hotel rooms sold.",
+  "section": "hotels",
+  "source_url": "https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar"
+ },
+ {
+  "term": "ADR (average daily rate)",
+  "definition": "Room revenue divided by rooms sold.",
+  "section": "hotels",
+  "source_url": "https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar"
+ },
+ {
+  "term": "RevPAR",
+  "definition": "Revenue per available room: occupancy times average daily rate.",
+  "section": "hotels",
+  "source_url": "https://www.costar.com/products/str-benchmark/resources/press-releases/us-hotels-report-first-full-year-occupancy-revpar"
+ }
+]

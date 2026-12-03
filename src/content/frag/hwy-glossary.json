@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Interchange",
+  "definition": "A junction where ramps carry traffic between two roads crossing at different levels, so traffic on the main line never stops.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Diamond interchange",
+  "definition": "Two intersections on the crossroad, one each side of the highway, joined by two diagonal exit ramps and two diagonal entry ramps; often signalized.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Cloverleaf",
+  "definition": "An interchange where loop ramps carry left turns; a full cloverleaf has four loops, a partial one fewer.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "Weaving",
+  "definition": "Traffic entering and leaving the highway crossing paths in the same short stretch, the main flaw of the cloverleaf.",
+  "section": "highway",
+  "source_url": "https://en.wikipedia.org/wiki/Cloverleaf_interchange"
+ },
+ {
+  "term": "Parclo",
+  "definition": "A partial cloverleaf: any cloverleaf with fewer than four loop ramps.",
+  "section": "highway",
+  "source_url": "https://transportation.ky.gov/saferoadsolutions/Documents/KYTC_Innovations_factsheet_cloverleaf%20and%20diamond.pdf"
+ },
+ {
+  "term": "SPUI",
+  "definition": "Single-point urban interchange: all ramps meet at a single point above or below the highway.",
+  "section": "highway",
+  "source_url": "https://www.kurumi.com/roads/interchanges/"
+ },
+ {
+  "term": "Right-of-way",
+  "definition": "The land owned for the highway itself; on the Interstate it must stay free of commercial services under 23 U.S.C. 111, apart from narrow exemptions and state-run vending machines.",
+  "section": "highway",
+  "source_url": "https://www.law.cornell.edu/uscode/text/23/111"
+ },
+ {
+  "term": "Federal share",
+  "definition": "The part of Interstate construction paid by the federal government: 90%, and up to 95% in western states with large areas of untaxed public land.",
+  "section": "highway",
+  "source_url": "https://highways.dot.gov/history/interstate-system/interstate-frequently-asked-questions"
+ },
+ {
+  "term": "Specific Service sign",
+  "definition": "The official name for the blue logo sign showing gas, food, lodging, camping, attractions or 24-hour pharmacies near an exit.",
+  "section": "services",
+  "source_url": "https://mutcd.fhwa.dot.gov/HTM/2009/part2/part2j.htm"
+ },
+ {
+  "term": "Logo panel",
+  "definition": "One business's logo on a Specific Service sign; the 2009 MUTCD allows no more than six per sign.",
+  "section": "services",
+  "source_url": "https://mutcd.fhwa.dot.gov/HTM/2009/part2/part2j.htm"
+ },
+ {
+  "term": "Travel center",
+  "definition": "A large truck stop with fuel for cars and trucks, food, showers and truck parking; Pilot, Love's and TravelCenters of America are the national chains.",
+  "section": "services",
+  "source_url": "https://www.businesswire.com/news/home/20260303283294/en/Pilot-Launches-Pilot-eats-to-Fuel-Journeys-with-Food-That-Goes-the-Distance"
+ },
+ {
+  "term": "In-store sales",
+  "definition": "Everything a convenience store sells other than fuel; in 2025 it earned most of the US industry's gross profit.",
+  "section": "services",
+  "source_url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-$340-billion"
+ },
+ {
+  "term": "Foodservice",
+  "definition": "Prepared food sold in a convenience store; 28.5% of in-store sales and 38.9% of in-store gross profit in 2025.",
+  "section": "services",
+  "source_url": "https://www.convenience.org/stay-current/press-releases/2026-press-releases/u-s-convenience-in-store-sales-top-$340-billion"
+ },
+ {
+  "term": "Waffle House Index",
+  "definition": "An informal green, yellow and red gauge of disaster impact based on whether Waffle House restaurants are fully open, on a limited menu or closed.",
+  "section": "services",
+  "source_url": "https://fortune.com/2026/10/08/waffle-house-index-natural-disaster-relief/"
+ },
+ {
+  "term": "Jump team",
+  "definition": "A Waffle House crew sent with generators to reopen restaurants after a storm.",
+  "section": "services",
+  "source_url": "https://www.npr.org/transcripts/647559570"
+ },
+ {
+  "term": "Milepost exit numbering",
+  "definition": "Numbering each exit by the milepost it sits at, counted from the route's southern or western end in each state; required by the 2009 MUTCD, which calls it the reference location sign method.",
+  "section": "highway",
+  "source_url": "https://mutcd.fhwa.dot.gov/htm/2009/part2/part2e.htm"
+ },
+ {
+  "term": "Consecutive exit numbering",
+  "definition": "The older method of numbering exits 1, 2, 3 in order from the route's southern or western end; the 2009 MUTCD says it shall not be used.",
+  "section": "highway",
+  "source_url": "https://www.fhwa.dot.gov/programadmin/interstate.cfm"
+ },
+ {
+  "term": "Interstate oasis",
+  "definition": "A facility off the Interstate right-of-way offering products and services to travelers, under a program set up by the 2005 SAFETEA-LU act.",
+  "section": "highway",
+  "source_url": "https://highways.dot.gov/history/interstate-system/interstate-frequently-asked-questions"
+ }
+]

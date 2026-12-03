@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Big box",
+  "definition": "A large, plain, single-story store that sells at volume with stock on the sales floor and parking in front; Home Depot's average store is about 104,000 sq ft plus a garden center (2025).",
+  "section": "boxes",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/many-stores-does-home-depot-002837601.html"
+ },
+ {
+  "term": "Category killer",
+  "definition": "A chain that dominates one product category so thoroughly that competitors close; Toys \"R\" Us is described as the first.",
+  "section": "boxes",
+  "source_url": "https://www.history.com/news/toys-r-us-closing-legacy"
+ },
+ {
+  "term": "Power center",
+  "definition": "ICSC: a 250,000-600,000 sq ft center with three or more category-dominant anchors filling 70-90% of the space and only a few small tenants.",
+  "section": "boxes",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Shadow anchor",
+  "definition": "A big store such as a Walmart, Target or Home Depot next to, but not part of, a shopping center, which draws shoppers to it.",
+  "section": "boxes",
+  "source_url": "https://chainstoreage.com/real-estate/risk-averse-strip-mall-landlords-seek-internet-proof-renters-smaller-spaces"
+ },
+ {
+  "term": "Co-tenancy clause",
+  "definition": "Lease language that cuts a tenant's rent, or lets it leave, if a named anchor closes or too much of the center goes dark.",
+  "section": "boxes",
+  "source_url": "https://www.wealthmanagement.com/real-estate/as-anchor-stores-close-co-tenancy-clauses-can-still-cause-more-problems"
+ },
+ {
+  "term": "Cannibalization",
+  "definition": "A new store taking sales from the same chain's existing stores nearby.",
+  "section": "boxes",
+  "source_url": "https://www.placer.ai/guides/retail-site-selection"
+ },
+ {
+  "term": "Off-price",
+  "definition": "Retailers selling brand-name goods below department-store prices, such as TJX, Ross and Burlington.",
+  "section": "boxes",
+  "source_url": "https://retaildive.com/news/off-price-retailers-take-market-share-tjx-ross-burlington/813868/"
+ },
+ {
+  "term": "Anchor",
+  "definition": "A large tenant, often a department store, that takes the biggest share of a center and usually sits at its ends.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Inline store",
+  "definition": "A standard shop along a mall's corridors, between the anchors.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "RMU (kiosk or cart)",
+  "definition": "A small, short-term specialty-leasing unit in a mall's common area.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Regional mall",
+  "definition": "ICSC: an enclosed general-merchandise or fashion center of 400,000-800,000 sq ft with stores facing a common walkway and at least two anchors.",
+  "section": "mall",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Super-regional mall",
+  "definition": "ICSC: a regional-style mall of 800,000 sq ft or more with three or more anchors and a trade area up to 25 miles.",
+  "section": "mall",
+  "source_url": "https://www.icsc.com/uploads/research/general/US_CENTER_CLASSIFICATION.pdf"
+ },
+ {
+  "term": "Percentage (overage) rent",
+  "definition": "Extra rent owed as a share of a tenant's sales above a breakpoint.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Natural breakpoint",
+  "definition": "Annual base rent divided by the agreed percentage rate: the sales level at which percentage rent begins.",
+  "section": "mall",
+  "source_url": "https://www.northmarq.com/insights/knowledge-center/understanding-percentage-rent-commercial-real-estate"
+ },
+ {
+  "term": "CAM (common area maintenance)",
+  "definition": "The cost of upkeep for shared areas such as corridors, parking lots and landscaping, usually charged back to tenants.",
+  "section": "mall",
+  "source_url": "https://www.ggp.com/en/resources/retailvisory/retailvisory-glossary/"
+ },
+ {
+  "term": "Edge city",
+  "definition": "Joel Garreau's 1991 term for a suburban hub with 5 million sq ft or more of office space, 600,000 sq ft or more of retail and more jobs than bedrooms.",
+  "section": "mall",
+  "source_url": "https://en.wikipedia.org/wiki/Edge_city"
+ }
+]

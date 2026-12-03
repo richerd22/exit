@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Which hotel chain started free breakfast?",
+  "a": "Hampton has the strongest documented claim: a 1998 company release says Hampton Inns, launched in 1984, were the first major chain to offer a free continental breakfast. Hilton now says Hampton was first with a free hot breakfast; both are company claims.",
+  "section": "expect"
+ },
+ {
+  "q": "Why does DoubleTree give you a cookie?",
+  "a": "DoubleTree introduced its chocolate chip cookie in 1986 as a turndown treat and moved it to check-in in 1995. It had handed out 483 million by February 2020, by Hilton's count.",
+  "section": "expect"
+ },
+ {
+  "q": "Does Embassy Suites still have free drinks at night?",
+  "a": "Yes. The nightly Evening Reception runs about 90 minutes with light snacks and two free drinks for guests 21 and over, according to Hilton in 2025.",
+  "section": "expect"
+ },
+ {
+  "q": "When did Holiday Inn Express start the cinnamon rolls?",
+  "a": "In 2003, when its Express Start breakfast bar rolled out to about 1,200 hotels with a signature cinnamon roll. Cinnabon-branded rolls followed in 2018.",
+  "section": "expect"
+ },
+ {
+  "q": "Where can you still stay in a champagne glass tub?",
+  "a": "Cove Haven in the Poconos still has its 7-foot champagne-glass whirlpools. Its sister resort Pocono Palace, which also had them, announced it would close on May 2, 2024.",
+  "section": "themed"
+ },
+ {
+  "q": "What is the best-rated hotel brand in 2026?",
+  "a": "J.D. Power ranks by segment: in 2026 The Ritz-Carlton led luxury at 785 of 1,000, Hampton by Hilton led upper midscale at 704 and Tru by Hilton led midscale at 695. On the ACSI's 0-100 scale, Hilton Hotels & Resorts led at 82.",
+  "section": "best"
+ },
+ {
+  "q": "What is the biggest mall in America?",
+  "a": "It depends on the measure. Mall of America reports 5.6 million sq ft of total space; King of Prussia calls itself the largest after its 2011 expansion; American Dream is mostly entertainment. All figures are self-reported and mix leasable and total area.",
+  "section": "best"
+ },
+ {
+  "q": "What is the Waffle House Index?",
+  "a": "An informal disaster gauge Craig Fugate says he devised in 2004: green for a full menu, yellow for a limited menu on a generator, red for closed. Its open-all-night business model makes a closure meaningful.",
+  "section": "best"
+ }
+]
