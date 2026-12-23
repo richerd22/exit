@@ -271,6 +271,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -423,7 +424,7 @@ def hub():
 <p class="dek">A love letter to the American exit: two hotels, a gas station, a strip mall, a gym in an old grocery store and a sign glowing at 3 AM. How it got built, who owns it, why it all looks the same and what happens to it next.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Take the first exit</a><a href="/hotel-brands/">Every hotel brand</a><a href="/center-types/">Every kind of shopping center</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
