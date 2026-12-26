@@ -1,0 +1,127 @@
+{
+ "name": "The Exit",
+ "titles": {
+  "boxes": "Big box stores and power centers: Target, Costco, Spirit Halloween",
+  "costs": "What sprawl costs: stroads, taxes, heat and pedestrian deaths",
+  "dead-malls": "Dead malls: why malls die and what they turn into",
+  "history": "How America built the strip mall and the highway exit",
+  "hotels": "Why there are two hotels at every highway exit",
+  "look": "Why every highway exit looks the same",
+  "mall": "The American shopping mall: who built it and who still goes",
+  "next": "What happens to malls and strip malls next",
+  "parking": "Parking lots and parking minimums in America",
+  "services": "Gas, food, lodging: highway signs, truck stops, Waffle House",
+  "strip": "What a strip mall is, and how it makes money",
+  "tenants": "Why every strip mall has a nail salon, a dentist and pizza",
+  "highway": "How interstate exits, numbers and interchanges work"
+ },
+ "noticed": [
+  [
+   "Every exit is the same exit",
+   "/look/#why-does-every-exit-have-the-same-stores"
+  ],
+  [
+   "Two Hiltons in one parking lot",
+   "/hotels/#why-are-there-two-hotels-at-every-exit"
+  ],
+  [
+   "Nail salon, pizza, dentist",
+   "/tenants/#why-is-every-strip-mall-a-nail-salon-a-pizza-place-and-a-dentist"
+  ],
+  [
+   "They gave me a warm cookie",
+   "/expect/#why-does-doubletree-give-you-a-cookie"
+  ],
+  [
+   "The old Party City is a Halloween store",
+   "/tenants/#why-is-there-a-spirit-halloween-in-the-old-party-city"
+  ],
+  [
+   "The parking lot is never full",
+   "/parking/#what-is-a-parking-minimum"
+  ],
+  [
+   "I had to leave the interstate to stay on it",
+   "/famous/#why-do-you-have-to-get-off-i-70-at-breezewood"
+  ],
+  [
+   "The mall gave me the creeps",
+   "/look/#why-do-empty-malls-and-hotel-hallways-feel-uncanny-online"
+  ],
+  [
+   "There's a tub shaped like a champagne glass",
+   "/themed/#when-did-the-champagne-glass-tub-come-out"
+  ],
+  [
+   "Four mattress stores, no customers",
+   "/tenants/#why-are-there-so-many-mattress-stores"
+  ],
+  [
+   "The road has no sidewalk",
+   "/costs/#what-is-a-stroad"
+  ],
+  [
+   "The Waffle House is still open",
+   "/services/#what-is-the-waffle-house-index"
+  ]
+ ],
+ "headings": {
+  "boxes": {
+   "how-big-is-a-box": "How big is a big box store?"
+  },
+  "next": {
+   "what-happens-next": "What happens to the highway exit next?"
+  },
+  "look": {
+   "does-the-same-box-mean-the-same-place": "Does the same chain building mean the same place?"
+  },
+  "costs": {
+   "what-does-dangerous-by-design-say": "What does the Dangerous by Design report say?"
+  },
+  "best": {
+   "which-is-the-longest-road": "Which is the longest road in America?"
+  }
+ },
+ "also": {
+  "parking": {
+   "what-is-a-parking-minimum": "empty huge lot spaces why"
+  },
+  "look": {
+   "why-do-empty-malls-and-hotel-hallways-feel-uncanny-online": "liminal backrooms creepy"
+  }
+ },
+ "nextdoor": {
+  "look": [
+   {
+    "at": "how-do-sign-codes-shape-the-exit",
+    "name": "The Neon",
+    "url": "https://neon.cold.fyi/billboards/#which-us-states-ban-billboards",
+    "text": "Which US states ban billboards?"
+   }
+  ],
+  "hotels": [
+   {
+    "at": "how-did-holiday-inn-start",
+    "name": "The Neon",
+    "url": "https://neon.cold.fyi/roadside/#what-was-the-holiday-inn-great-sign",
+    "text": "What was the Holiday Inn Great Sign?"
+   }
+  ],
+  "tenants": [
+   {
+    "at": "why-is-there-a-spirit-halloween-in-the-old-party-city",
+    "name": "The Exit",
+    "url": "/boxes/#how-does-spirit-halloween-get-its-stores",
+    "text": "How does Spirit Halloween get its stores?"
+   }
+  ],
+  "boxes": [
+   {
+    "at": "how-does-spirit-halloween-get-its-stores",
+    "name": "The Exit",
+    "url": "/tenants/#why-is-there-a-spirit-halloween-in-the-old-party-city",
+    "text": "Why is there a Spirit Halloween in the old Party City?"
+   }
+  ]
+ }
+}
